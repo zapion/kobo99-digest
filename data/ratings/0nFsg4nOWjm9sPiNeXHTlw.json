@@ -1,0 +1,30 @@
+{
+  "kobo_id": "0nFsg4nOWjm9sPiNeXHTlw",
+  "title": "大腦比你先決定！",
+  "hints": {
+    "original_title": "조종당하는 인간",
+    "original_author": "김석재"
+  },
+  "platforms": {
+    "goodreads": {
+      "platform": "goodreads",
+      "fetched_at": "2026-11-30T02:31:58+00:00",
+      "status": "not_found"
+    },
+    "books": {
+      "platform": "books",
+      "fetched_at": "2026-11-30T02:31:58+00:00",
+      "status": "ok",
+      "url": "https://www.books.com.tw/products/0011067148",
+      "matched_title": "大腦比你先決定！：腦科學權威拆解總是搶先的慣性模式，擺脫三分鐘熱度、購物狂、成癮行為及關係困境",
+      "score": 4.0,
+      "count": 2,
+      "via": "apify"
+    },
+    "amazon": {
+      "platform": "amazon",
+      "fetched_at": "2026-11-30T02:31:58+00:00",
+      "status": "not_found"
+    }
+  }
+}

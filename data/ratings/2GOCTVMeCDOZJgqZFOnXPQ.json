@@ -1,0 +1,37 @@
+{
+  "kobo_id": "2GOCTVMeCDOZJgqZFOnXPQ",
+  "title": "竊取全世界",
+  "hints": {
+    "original_title": "The Great Heist: China's Epic Campaign to Steal America's Secrets",
+    "original_author": "David R. Shedd, Andrew Badger"
+  },
+  "platforms": {
+    "goodreads": {
+      "platform": "goodreads",
+      "fetched_at": "2026-11-30T02:31:58+00:00",
+      "status": "not_found"
+    },
+    "books": {
+      "platform": "books",
+      "fetched_at": "2026-11-30T02:31:58+00:00",
+      "status": "ok",
+      "url": "https://www.books.com.tw/products/E050355524",
+      "matched_title": "竊取全世界：從晶片技術、軍事機密到醫療數據，中國間諜活動如何掠奪全球 (電子書)",
+      "score": 4.5,
+      "count": 2,
+      "via": "apify"
+    },
+    "amazon": {
+      "platform": "amazon",
+      "fetched_at": "2026-11-30T02:31:58+00:00",
+      "status": "not_found"
+    },
+    "kobo": {
+      "platform": "kobo",
+      "fetched_at": "2026-11-30T02:31:58+00:00",
+      "status": "no_rating",
+      "url": "https://www.kobo.com/tw/zh/ebook/2GOCTVMeCDOZJgqZFOnXPQ",
+      "via": "apify"
+    }
+  }
+}

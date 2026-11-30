@@ -1,28 +1,43 @@
 {
   "kobo_id": "zgWGYwsmmD2EwSYncwmPog",
   "title": "迷你退休",
-  "hints": {},
+  "hints": {
+    "original_title": "迷你退休",
+    "original_author": "黃千碩"
+  },
   "platforms": {
     "goodreads": {
       "platform": "goodreads",
-      "fetched_at": "2026-11-16T02:31:58+00:00",
-      "status": "not_found"
+      "fetched_at": "2026-11-30T02:31:58+00:00",
+      "status": "blocked",
+      "url": "https://www.goodreads.com/book/show/222376615",
+      "detail": "www.goodreads.com already blocked us this run"
     },
     "books": {
       "platform": "books",
-      "fetched_at": "2026-11-16T02:31:58+00:00",
+      "fetched_at": "2026-11-30T02:31:58+00:00",
       "status": "no_rating",
       "url": "https://www.books.com.tw/products/0010751724",
       "via": "apify"
     },
     "amazon": {
       "platform": "amazon",
-      "fetched_at": "2026-11-16T02:31:58+00:00",
-      "status": "not_found"
+      "fetched_at": "2026-11-30T02:31:58+00:00",
+      "status": "low_confidence",
+      "tried": [
+        {
+          "url": "https://www.amazon.com/dp/B0HKK9PGLC",
+          "title": "Retire Often: How anyone can take multiple career breaks to unlock adventure, advance their career, and find financial freedom",
+          "authors": [
+            "Jillian Johnsrud"
+          ],
+          "confidence": 0.0
+        }
+      ]
     },
     "kobo": {
       "platform": "kobo",
-      "fetched_at": "2026-11-16T02:31:58+00:00",
+      "fetched_at": "2026-11-30T02:31:58+00:00",
       "status": "no_rating",
       "url": "https://www.kobo.com/tw/zh/ebook/zgWGYwsmmD2EwSYncwmPog",
       "via": "apify"

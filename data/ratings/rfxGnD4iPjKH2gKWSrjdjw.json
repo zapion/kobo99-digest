@@ -5,22 +5,39 @@
   "platforms": {
     "goodreads": {
       "platform": "goodreads",
-      "fetched_at": "2026-11-16T02:31:58+00:00",
-      "status": "not_found"
+      "fetched_at": "2026-11-30T02:31:58+00:00",
+      "status": "blocked",
+      "url": "https://www.goodreads.com/book/show/205698729",
+      "detail": "www.goodreads.com already blocked us this run"
     },
     "books": {
       "platform": "books",
-      "fetched_at": "2026-11-16T02:31:58+00:00",
-      "status": "not_found"
+      "fetched_at": "2026-11-30T02:31:58+00:00",
+      "status": "ok",
+      "url": "https://www.books.com.tw/products/E050336758",
+      "matched_title": "笑與幽默：正向心理學第一本專書，你要不要也開一帖大笑處方箋？ (電子書)",
+      "score": 5.0,
+      "count": 1,
+      "via": "apify"
     },
     "amazon": {
       "platform": "amazon",
-      "fetched_at": "2026-11-16T02:31:58+00:00",
-      "status": "not_found"
+      "fetched_at": "2026-11-30T02:31:58+00:00",
+      "status": "low_confidence",
+      "tried": [
+        {
+          "url": "https://www.amazon.com/dp/B0CSDTXTMM",
+          "title": "The Positive Psychology of Laughter and Humour (Positive Psychology in Practice)",
+          "authors": [
+            "Freda Gonot-Schoupinsky"
+          ],
+          "confidence": 0.0
+        }
+      ]
     },
     "kobo": {
       "platform": "kobo",
-      "fetched_at": "2026-11-16T02:31:58+00:00",
+      "fetched_at": "2026-11-30T02:31:58+00:00",
       "status": "no_rating",
       "url": "https://www.kobo.com/tw/zh/ebook/rfxGnD4iPjKH2gKWSrjdjw",
       "via": "apify"

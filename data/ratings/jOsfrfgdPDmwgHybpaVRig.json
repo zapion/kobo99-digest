@@ -1,0 +1,49 @@
+{
+  "kobo_id": "jOsfrfgdPDmwgHybpaVRig",
+  "title": "情緒過勞",
+  "hints": {
+    "original_title": "마음이 하찮니: 스스로 방치한 마음을 돌아보고 자존감을 다시 채우는 시간",
+    "original_author": "Emily Nagoski, Amelia Nagoski"
+  },
+  "platforms": {
+    "goodreads": {
+      "platform": "goodreads",
+      "fetched_at": "2026-11-30T02:31:58+00:00",
+      "status": "ok",
+      "url": "https://www.goodreads.com/book/show/53362649-burnout",
+      "matched_title": "Burnout: The Secret to Unlocking the Stress Cycle",
+      "score": 3.91,
+      "count": 69133
+    },
+    "books": {
+      "platform": "books",
+      "fetched_at": "2026-11-30T02:31:58+00:00",
+      "status": "low_confidence",
+      "tried": [
+        {
+          "url": "https://www.books.com.tw/products/0010886056",
+          "title": "情緒過勞的我，有些話想對自己說：閱讀治療師陪你走過心靈修復之路，擺脫五種毒性心態，重建剛剛好的人際距離與自我平衡",
+          "authors": [
+            "趙玟英"
+          ],
+          "confidence": 0.8
+        }
+      ]
+    },
+    "amazon": {
+      "platform": "amazon",
+      "fetched_at": "2026-11-30T02:31:58+00:00",
+      "status": "not_found"
+    },
+    "kobo": {
+      "platform": "kobo",
+      "fetched_at": "2026-11-30T02:31:58+00:00",
+      "status": "ok",
+      "url": "https://www.kobo.com/tw/zh/ebook/jOsfrfgdPDmwgHybpaVRig",
+      "matched_title": "情緒過勞：如何自我修復，在職場帶人又帶心",
+      "score": 4.0,
+      "count": 1,
+      "via": "apify"
+    }
+  }
+}

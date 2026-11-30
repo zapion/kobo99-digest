@@ -15,7 +15,17 @@
       "cover_url": "https://cdn.kobo.com/book-images/2e184e12-0be4-4d1e-8372-4a2008a4cd43/300/300/False/2GOCTVMeCDOZJgqZFOnXPQ.jpg",
       "list_price": 339,
       "sale_price": 288,
-      "rank": 1
+      "rank": 1,
+      "ratings": [
+        {
+          "platform": "books",
+          "name": "博客來",
+          "score": 4.5,
+          "count": 2,
+          "url": "https://www.books.com.tw/products/E050355524",
+          "source": "page"
+        }
+      ]
     },
     {
       "title": "為什麼我什麼都不想做？",
@@ -24,7 +34,8 @@
       "cover_url": "https://cdn.kobo.com/book-images/f8751428-56b1-4163-a8ca-9c506f0a860f/300/300/False/V6JrXnozvju1YdMvv6QALA.jpg",
       "list_price": 306,
       "sale_price": 260,
-      "rank": 2
+      "rank": 2,
+      "ratings": []
     },
     {
       "title": "哈佛商學院新世代生涯課",
@@ -33,7 +44,17 @@
       "cover_url": "https://cdn.kobo.com/book-images/63695ca8-5de3-4928-80b0-1a59e43ed659/300/300/False/iKd4mlv5_DSZZeqJfxYpoA.jpg",
       "list_price": 287,
       "sale_price": 244,
-      "rank": 3
+      "rank": 3,
+      "ratings": [
+        {
+          "platform": "amazon",
+          "name": "Amazon",
+          "score": 4.3,
+          "count": 53,
+          "url": "https://www.amazon.com/dp/0063283581",
+          "source": "page"
+        }
+      ]
     },
     {
       "title": "情緒過勞",
@@ -42,7 +63,25 @@
       "cover_url": "https://cdn.kobo.com/book-images/59595489-2dd2-4c4e-b942-1d8282a91075/300/300/False/jOsfrfgdPDmwgHybpaVRig.jpg",
       "list_price": 287,
       "sale_price": 244,
-      "rank": 4
+      "rank": 4,
+      "ratings": [
+        {
+          "platform": "kobo",
+          "name": "Kobo",
+          "score": 4.0,
+          "count": 1,
+          "url": "https://www.kobo.com/tw/zh/ebook/jOsfrfgdPDmwgHybpaVRig",
+          "source": "page"
+        },
+        {
+          "platform": "goodreads",
+          "name": "Goodreads",
+          "score": 3.91,
+          "count": 69133,
+          "url": "https://www.goodreads.com/book/show/53362649-burnout",
+          "source": "page"
+        }
+      ]
     },
     {
       "title": "大腦比你先決定！",
@@ -51,7 +90,17 @@
       "cover_url": "https://cdn.kobo.com/book-images/b4cba5a6-0ad3-43d2-8319-eccf8e510ea7/300/300/False/0nFsg4nOWjm9sPiNeXHTlw.jpg",
       "list_price": 298,
       "sale_price": 253,
-      "rank": 5
+      "rank": 5,
+      "ratings": [
+        {
+          "platform": "books",
+          "name": "博客來",
+          "score": 4.0,
+          "count": 2,
+          "url": "https://www.books.com.tw/products/0011067148",
+          "source": "page"
+        }
+      ]
     },
     {
       "title": "超韌性",
@@ -60,7 +109,17 @@
       "cover_url": "https://cdn.kobo.com/book-images/819b2506-2e19-4465-a74c-a4ba1ed55bbe/300/300/False/ooizsb40aDyfxOd8ga1MDw.jpg",
       "list_price": 286,
       "sale_price": 243,
-      "rank": 6
+      "rank": 6,
+      "ratings": [
+        {
+          "platform": "kobo",
+          "name": "Kobo",
+          "score": 5.0,
+          "count": 1,
+          "url": "https://www.kobo.com/tw/zh/ebook/ooizsb40aDyfxOd8ga1MDw",
+          "source": "page"
+        }
+      ]
     },
     {
       "title": "如何在黑暗房間找一隻黑貓",
@@ -69,7 +128,33 @@
       "cover_url": "https://cdn.kobo.com/book-images/0d63c3f9-1501-43d9-b5ef-2edf58bc6244/300/300/False/lHg2-Qb2XjGATrO91v9yCg.jpg",
       "list_price": 262,
       "sale_price": 223,
-      "rank": 7
+      "rank": 7,
+      "ratings": [
+        {
+          "platform": "kobo",
+          "name": "Kobo",
+          "score": 5.0,
+          "count": 1,
+          "url": "https://www.kobo.com/tw/zh/ebook/lHg2-Qb2XjGATrO91v9yCg",
+          "source": "page"
+        },
+        {
+          "platform": "books",
+          "name": "博客來",
+          "score": 4.5,
+          "count": 12,
+          "url": "https://www.books.com.tw/products/E050237052",
+          "source": "page"
+        },
+        {
+          "platform": "amazon",
+          "name": "Amazon",
+          "score": 4.2,
+          "count": 16,
+          "url": "https://www.amazon.com/dp/1786780852",
+          "source": "page"
+        }
+      ]
     },
     {
       "title": "侵密關係【家弒女王最新懸疑力作！】",
@@ -78,7 +163,17 @@
       "cover_url": "https://cdn.kobo.com/book-images/62978148-8ee3-4998-9bbf-6647f43548c2/300/300/False/r2T-tDhKujOK9pt1o2sFdQ.jpg",
       "list_price": 250,
       "sale_price": 212,
-      "rank": 8
+      "rank": 8,
+      "ratings": [
+        {
+          "platform": "kobo",
+          "name": "Kobo",
+          "score": 3.67,
+          "count": 3,
+          "url": "https://www.kobo.com/tw/zh/ebook/r2T-tDhKujOK9pt1o2sFdQ",
+          "source": "page"
+        }
+      ]
     },
     {
       "title": "偽勞動",
@@ -87,7 +182,17 @@
       "cover_url": "https://cdn.kobo.com/book-images/f180adc9-ad03-4a9d-9136-14b5206cbbc3/300/300/False/yTF_qCZqHTy_H-hJj5p5cA.jpg",
       "list_price": 345,
       "sale_price": 293,
-      "rank": 9
+      "rank": 9,
+      "ratings": [
+        {
+          "platform": "goodreads",
+          "name": "Goodreads",
+          "score": 4.01,
+          "count": 37708,
+          "url": "https://www.goodreads.com/book/show/34466958-bullshit-jobs",
+          "source": "page"
+        }
+      ]
     },
     {
       "title": "這沒什麼好說的",
@@ -96,7 +201,8 @@
       "cover_url": "https://cdn.kobo.com/book-images/42beb740-f852-4d9e-8c67-a4fabf93e478/300/300/False/FGQtj3lSGzS2QWvP1wHIRQ.jpg",
       "list_price": 366,
       "sale_price": 311,
-      "rank": 10
+      "rank": 10,
+      "ratings": []
     }
   ]
 }

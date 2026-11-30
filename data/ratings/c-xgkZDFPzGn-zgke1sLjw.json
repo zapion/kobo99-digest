@@ -1,26 +1,59 @@
 {
   "kobo_id": "c-xgkZDFPzGn-zgke1sLjw",
   "title": "駕馭幸運",
-  "hints": {},
+  "hints": {
+    "original_title": "Dance with Chance: Making Luck Work for You",
+    "original_author": "Spyros Makridakis, Robin Hogarth, Anil Gaba"
+  },
   "platforms": {
     "goodreads": {
       "platform": "goodreads",
-      "fetched_at": "2026-11-16T02:31:58+00:00",
-      "status": "not_found"
+      "fetched_at": "2026-11-30T02:31:58+00:00",
+      "status": "blocked",
+      "url": "https://www.goodreads.com/book/show/225819751",
+      "detail": "www.goodreads.com already blocked us this run"
     },
     "books": {
       "platform": "books",
-      "fetched_at": "2026-11-16T02:31:58+00:00",
-      "status": "not_found"
+      "fetched_at": "2026-11-30T02:31:58+00:00",
+      "status": "low_confidence",
+      "tried": [
+        {
+          "url": "https://www.books.com.tw/products/E050357219",
+          "title": "駕馭幸運：華頓商學院市場經濟權威教授，掌握競爭優勢的隱藏經濟學 (電子書)",
+          "authors": [
+            "賈德．凱斯勒"
+          ],
+          "confidence": 0.0
+        },
+        {
+          "url": "https://www.books.com.tw/products/E050291645",
+          "title": "駕馭機運的長贏思維：成功只是倖存者偏差？從健康、投資到事業，讓每一個風險變好運的決策指南 (電子書)",
+          "authors": [
+            "史畢羅斯．馬克里達奇,羅賓．霍格思,阿尼爾．加巴"
+          ],
+          "confidence": 0.55
+        }
+      ]
     },
     "amazon": {
       "platform": "amazon",
-      "fetched_at": "2026-11-16T02:31:58+00:00",
-      "status": "not_found"
+      "fetched_at": "2026-11-30T02:31:58+00:00",
+      "status": "low_confidence",
+      "tried": [
+        {
+          "url": "https://www.amazon.com/dp/B0DVSNM119",
+          "title": "Lucky by Design: The Hidden Economics You Need to Get More of What You Want",
+          "authors": [
+            "Judd Kessler"
+          ],
+          "confidence": 0.0
+        }
+      ]
     },
     "kobo": {
       "platform": "kobo",
-      "fetched_at": "2026-11-16T02:31:58+00:00",
+      "fetched_at": "2026-11-30T02:31:58+00:00",
       "status": "no_rating",
       "url": "https://www.kobo.com/tw/zh/ebook/c-xgkZDFPzGn-zgke1sLjw",
       "via": "apify"

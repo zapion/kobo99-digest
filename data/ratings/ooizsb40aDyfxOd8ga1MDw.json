@@ -1,0 +1,35 @@
+{
+  "kobo_id": "ooizsb40aDyfxOd8ga1MDw",
+  "title": "超韌性",
+  "hints": {
+    "original_title": "Shatterproof",
+    "original_author": "Tasha Eurich"
+  },
+  "platforms": {
+    "goodreads": {
+      "platform": "goodreads",
+      "fetched_at": "2026-11-30T02:31:58+00:00",
+      "status": "not_found"
+    },
+    "books": {
+      "platform": "books",
+      "fetched_at": "2026-11-30T02:31:58+00:00",
+      "status": "not_found"
+    },
+    "amazon": {
+      "platform": "amazon",
+      "fetched_at": "2026-11-30T02:31:58+00:00",
+      "status": "not_found"
+    },
+    "kobo": {
+      "platform": "kobo",
+      "fetched_at": "2026-11-30T02:31:58+00:00",
+      "status": "ok",
+      "url": "https://www.kobo.com/tw/zh/ebook/ooizsb40aDyfxOd8ga1MDw",
+      "matched_title": "超韌性：重新定義面對逆境的能力",
+      "score": 5.0,
+      "count": 1,
+      "via": "apify"
+    }
+  }
+}

@@ -2,8 +2,8 @@
   "kobo_id": "VDZ2zHKh0TqZh7N0PAVnvg",
   "title": "聰明人才懂的清晰思考",
   "hints": {
-    "original_title": "Think Clearly: Eight Simple Rules to Succeed in the Data Age",
-    "original_author": "Kiko Llaneras"
+    "original_title": "Clear Thinking: Turning Ordinary Moments into Extraordinary Results",
+    "original_author": "Shane Parrish"
   },
   "platforms": {
     "goodreads": {
@@ -17,27 +17,27 @@
     },
     "books": {
       "platform": "books",
-      "fetched_at": "2026-11-16T02:31:58+00:00",
-      "status": "low_confidence",
-      "tried": [
-        {
-          "url": "https://www.books.com.tw/products/0011062965",
-          "title": "聰明人才懂的清晰思考：簡單算計搞定複雜數據世界的八大法則",
-          "authors": [
-            "奇科．亞內拉斯"
-          ],
-          "confidence": 0.97
-        }
-      ]
+      "fetched_at": "2026-11-30T02:31:58+00:00",
+      "status": "ok",
+      "url": "https://www.books.com.tw/products/0011062965",
+      "matched_title": "聰明人才懂的清晰思考：簡單算計搞定複雜數據世界的八大法則",
+      "score": 4.5,
+      "count": 2,
+      "via": "apify"
     },
     "amazon": {
       "platform": "amazon",
-      "fetched_at": "2026-11-16T02:31:58+00:00",
-      "status": "not_found"
+      "fetched_at": "2026-11-30T02:31:58+00:00",
+      "status": "ok",
+      "url": "https://www.amazon.com/dp/1529915953",
+      "matched_title": "Clear Thinking: Turning Ordinary Moments into Extraordinary Results",
+      "score": 4.6,
+      "count": 3154,
+      "via": "apify"
     },
     "kobo": {
       "platform": "kobo",
-      "fetched_at": "2026-11-16T02:31:58+00:00",
+      "fetched_at": "2026-11-30T02:31:58+00:00",
       "status": "no_rating",
       "url": "https://www.kobo.com/tw/zh/ebook/VDZ2zHKh0TqZh7N0PAVnvg",
       "via": "apify"

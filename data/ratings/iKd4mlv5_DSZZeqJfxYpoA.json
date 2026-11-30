@@ -1,0 +1,37 @@
+{
+  "kobo_id": "iKd4mlv5_DSZZeqJfxYpoA",
+  "title": "哈佛商學院新世代生涯課",
+  "hints": {
+    "original_title": "Job Moves: 9 Steps for Making Progress in Your Career",
+    "original_author": "Ethan Bernstein, Michael B. Horn, Bob Moesta"
+  },
+  "platforms": {
+    "goodreads": {
+      "platform": "goodreads",
+      "fetched_at": "2026-11-30T02:31:58+00:00",
+      "status": "not_found"
+    },
+    "books": {
+      "platform": "books",
+      "fetched_at": "2026-11-30T02:31:58+00:00",
+      "status": "not_found"
+    },
+    "amazon": {
+      "platform": "amazon",
+      "fetched_at": "2026-11-30T02:31:58+00:00",
+      "status": "ok",
+      "url": "https://www.amazon.com/dp/0063283581",
+      "matched_title": "Job Moves: 9 Steps for Making Progress in Your Career – A USA Today Bestselling Framework for Career Growth and Fulfillment",
+      "score": 4.3,
+      "count": 53,
+      "via": "apify"
+    },
+    "kobo": {
+      "platform": "kobo",
+      "fetched_at": "2026-11-30T02:31:58+00:00",
+      "status": "no_rating",
+      "url": "https://www.kobo.com/tw/zh/ebook/iKd4mlv5_DSZZeqJfxYpoA",
+      "via": "apify"
+    }
+  }
+}

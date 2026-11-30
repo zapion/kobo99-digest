@@ -1,0 +1,55 @@
+{
+  "kobo_id": "lHg2-Qb2XjGATrO91v9yCg",
+  "title": "如何在黑暗房間找一隻黑貓",
+  "hints": {
+    "original_title": "How to Find a Black Cat in a Dark Room",
+    "original_author": "Jacob Burak"
+  },
+  "platforms": {
+    "goodreads": {
+      "platform": "goodreads",
+      "fetched_at": "2026-11-30T02:31:58+00:00",
+      "status": "low_confidence",
+      "tried": [
+        {
+          "url": "https://www.goodreads.com/book/show/36426666-how-to-find-a-black-cat-in-a-dark-room",
+          "title": "How to Find a Black Cat in a Dark Room: The Psychology of Intuition, Influence, Decision Making and Trust",
+          "authors": [
+            "Jacob Burak"
+          ],
+          "confidence": 0.6
+        }
+      ]
+    },
+    "books": {
+      "platform": "books",
+      "fetched_at": "2026-11-30T02:31:58+00:00",
+      "status": "ok",
+      "url": "https://www.books.com.tw/products/E050237052",
+      "matched_title": "如何在黑暗房間找一隻黑貓：放下恐懼、焦慮、偏見與自戀，找回幸福快樂 (電子書)",
+      "score": 4.5,
+      "count": 12,
+      "via": "apify"
+    },
+    "amazon": {
+      "platform": "amazon",
+      "fetched_at": "2026-11-30T02:31:58+00:00",
+      "status": "ok",
+      "url": "https://www.amazon.com/dp/1786780852",
+      "matched_title": "How To Find a Black Cat in a Dark Room: The Psychology of Intuition, Influence, Decision Making and Trust",
+      "score": 4.2,
+      "count": 16,
+      "via": "apify"
+    },
+    "kobo": {
+      "platform": "kobo",
+      "fetched_at": "2026-11-30T02:31:58+00:00",
+      "status": "ok",
+      "url": "https://www.kobo.com/tw/zh/ebook/lHg2-Qb2XjGATrO91v9yCg",
+      "matched_title": "如何在黑暗房間找一隻黑貓──放下恐懼、焦慮、偏見與自戀，找回幸福快樂",
+      "score": 5.0,
+      "count": 1,
+      "via": "apify"
+    }
+  }
+}

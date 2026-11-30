@@ -2,8 +2,8 @@
   "kobo_id": "xnAOk9kVHjKCEE9q4wbHhQ",
   "title": "存在感",
   "hints": {
-    "original_title": "Mattering: The Secret to a Life of Deep Connection and Purpose",
-    "original_author": "Jennifer Wallace"
+    "original_title": "Presence: Bringing Your Boldest Self to Your Biggest Challenges",
+    "original_author": "Amy Cuddy"
   },
   "platforms": {
     "goodreads": {
@@ -27,8 +27,13 @@
     },
     "amazon": {
       "platform": "amazon",
-      "fetched_at": "2026-11-16T02:31:58+00:00",
-      "status": "not_found"
+      "fetched_at": "2026-11-30T02:31:58+00:00",
+      "status": "ok",
+      "url": "https://www.amazon.com/dp/0316305626",
+      "matched_title": "Presence: Bringing Your Boldest Self to Your Biggest Challenges",
+      "score": 4.5,
+      "count": 3931,
+      "via": "apify"
     },
     "kobo": {
       "platform": "kobo",

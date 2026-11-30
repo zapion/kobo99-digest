@@ -2,14 +2,16 @@
   "kobo_id": "vn6YGXio_j-Ts_KHbmphQA",
   "title": "惡意是怎麼形成的？",
   "hints": {
-    "original_title": "Dark Factor - Die Essenz des Bösen in uns",
-    "original_author": "Benjamin E. Hilbig, Morten Moshagen, Ingo Zettler"
+    "original_title": "Spite: The Upside of Your Dark Side",
+    "original_author": "Simon McCarthy-Jones"
   },
   "platforms": {
     "goodreads": {
       "platform": "goodreads",
-      "fetched_at": "2026-11-16T02:31:58+00:00",
-      "status": "not_found"
+      "fetched_at": "2026-11-30T02:31:58+00:00",
+      "status": "blocked",
+      "url": "https://www.goodreads.com/book/show/230604921",
+      "detail": "www.goodreads.com already blocked us this run"
     },
     "books": {
       "platform": "books",
@@ -23,8 +25,13 @@
     },
     "amazon": {
       "platform": "amazon",
-      "fetched_at": "2026-11-16T02:31:58+00:00",
-      "status": "not_found"
+      "fetched_at": "2026-11-30T02:31:58+00:00",
+      "status": "ok",
+      "url": "https://www.amazon.com/dp/1541646991",
+      "matched_title": "Spite: The Upside of Your Dark Side",
+      "score": 3.9,
+      "count": 28,
+      "via": "apify"
     },
     "kobo": {
       "platform": "kobo",

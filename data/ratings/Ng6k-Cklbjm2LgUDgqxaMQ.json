@@ -8,12 +8,14 @@
   "platforms": {
     "goodreads": {
       "platform": "goodreads",
-      "fetched_at": "2026-11-16T02:31:58+00:00",
-      "status": "not_found"
+      "fetched_at": "2026-11-30T02:31:58+00:00",
+      "status": "blocked",
+      "url": "https://www.goodreads.com/book/show/228062215-captain-s-dinner",
+      "detail": "www.goodreads.com already blocked us this run"
     },
     "books": {
       "platform": "books",
-      "fetched_at": "2026-11-16T02:31:58+00:00",
+      "fetched_at": "2026-11-30T02:31:58+00:00",
       "status": "not_found"
     },
     "amazon": {

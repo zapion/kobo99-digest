@@ -37,9 +37,9 @@
           "platform": "amazon",
           "name": "Amazon",
           "score": 4.7,
-          "count": 187,
+          "count": 190,
           "url": "https://www.amazon.com/dp/B0FCRG3YG9",
-          "source": "kobo99"
+          "source": "page"
         }
       ]
     },
@@ -80,9 +80,9 @@
           "platform": "amazon",
           "name": "Amazon",
           "score": 4.5,
-          "count": 531,
-          "url": "https://www.amazon.com/dp/B0FFZY9V8V",
-          "source": "kobo99"
+          "count": 3931,
+          "url": "https://www.amazon.com/dp/0316305626",
+          "source": "page"
         }
       ]
     },
@@ -100,8 +100,8 @@
           "name": "博客來",
           "score": 4.5,
           "count": 2,
-          "url": "https://www.books.com.tw/products/E050358447",
-          "source": "kobo99"
+          "url": "https://www.books.com.tw/products/0011062965",
+          "source": "page"
         },
         {
           "platform": "goodreads",
@@ -114,10 +114,10 @@
         {
           "platform": "amazon",
           "name": "Amazon",
-          "score": 4.5,
-          "count": 14,
-          "url": "https://www.amazon.com/dp/B0D2KS1GZD",
-          "source": "kobo99"
+          "score": 4.6,
+          "count": 3154,
+          "url": "https://www.amazon.com/dp/1529915953",
+          "source": "page"
         }
       ]
     },
@@ -209,9 +209,9 @@
           "platform": "amazon",
           "name": "Amazon",
           "score": 4.3,
-          "count": 651,
+          "count": 653,
           "url": "https://www.amazon.co.jp/dp/412207567X",
-          "source": "kobo99"
+          "source": "page"
         }
       ]
     },
@@ -329,10 +329,10 @@
         {
           "platform": "amazon",
           "name": "Amazon",
-          "score": 3.7,
-          "count": 6,
-          "url": "https://www.amazon.com/dp/B0F2VCCHJP",
-          "source": "kobo99"
+          "score": 3.9,
+          "count": 28,
+          "url": "https://www.amazon.com/dp/1541646991",
+          "source": "page"
         }
       ]
     },
@@ -394,7 +394,7 @@
           "score": 5.0,
           "count": 1,
           "url": "https://www.books.com.tw/products/E050336758",
-          "source": "kobo99"
+          "source": "page"
         },
         {
           "platform": "readmoo",
