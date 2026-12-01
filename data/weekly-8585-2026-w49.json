@@ -24,6 +24,30 @@
           "count": 2,
           "url": "https://www.books.com.tw/products/E050355524",
           "source": "page"
+        },
+        {
+          "platform": "readmoo",
+          "name": "讀墨",
+          "score": 4.0,
+          "count": 8,
+          "url": "https://kobo99.com/",
+          "source": "kobo99"
+        },
+        {
+          "platform": "goodreads",
+          "name": "Goodreads",
+          "score": 4.2,
+          "count": 179,
+          "url": "https://www.goodreads.com/book/show/243757553",
+          "source": "kobo99"
+        },
+        {
+          "platform": "amazon",
+          "name": "Amazon",
+          "score": 4.7,
+          "count": 106,
+          "url": "https://www.amazon.com/dp/B0F3XY4Z2K",
+          "source": "kobo99"
         }
       ]
     },
@@ -35,7 +59,32 @@
       "list_price": 306,
       "sale_price": 260,
       "rank": 2,
-      "ratings": []
+      "ratings": [
+        {
+          "platform": "books",
+          "name": "博客來",
+          "score": 5.0,
+          "count": 1,
+          "url": "https://www.books.com.tw/products/E050355225",
+          "source": "kobo99"
+        },
+        {
+          "platform": "readmoo",
+          "name": "讀墨",
+          "score": 4.8,
+          "count": 12,
+          "url": "https://kobo99.com/",
+          "source": "kobo99"
+        },
+        {
+          "platform": "goodreads",
+          "name": "Goodreads",
+          "score": 3.0,
+          "count": 1,
+          "url": "https://kobo99.com/",
+          "source": "kobo99"
+        }
+      ]
     },
     {
       "title": "哈佛商學院新世代生涯課",
@@ -46,6 +95,30 @@
       "sale_price": 244,
       "rank": 3,
       "ratings": [
+        {
+          "platform": "books",
+          "name": "博客來",
+          "score": 5.0,
+          "count": 2,
+          "url": "https://www.books.com.tw/products/E050335117",
+          "source": "kobo99"
+        },
+        {
+          "platform": "readmoo",
+          "name": "讀墨",
+          "score": 5.0,
+          "count": 2,
+          "url": "https://kobo99.com/",
+          "source": "kobo99"
+        },
+        {
+          "platform": "goodreads",
+          "name": "Goodreads",
+          "score": 3.79,
+          "count": 199,
+          "url": "https://www.goodreads.com/book/show/199531692",
+          "source": "kobo99"
+        },
         {
           "platform": "amazon",
           "name": "Amazon",
@@ -74,12 +147,36 @@
           "source": "page"
         },
         {
+          "platform": "books",
+          "name": "博客來",
+          "score": 4.0,
+          "count": 6,
+          "url": "https://www.books.com.tw/products/E050353261",
+          "source": "kobo99"
+        },
+        {
+          "platform": "readmoo",
+          "name": "讀墨",
+          "score": 3.7,
+          "count": 3,
+          "url": "https://kobo99.com/",
+          "source": "kobo99"
+        },
+        {
           "platform": "goodreads",
           "name": "Goodreads",
           "score": 3.91,
           "count": 69133,
           "url": "https://www.goodreads.com/book/show/53362649-burnout",
           "source": "page"
+        },
+        {
+          "platform": "amazon",
+          "name": "Amazon",
+          "score": 5.0,
+          "count": 139,
+          "url": "https://www.amazon.com/dp/B0DTHWCNDY",
+          "source": "kobo99"
         }
       ]
     },
@@ -99,6 +196,14 @@
           "count": 2,
           "url": "https://www.books.com.tw/products/0011067148",
           "source": "page"
+        },
+        {
+          "platform": "goodreads",
+          "name": "Goodreads",
+          "score": 4.0,
+          "count": 1,
+          "url": "https://www.goodreads.com/book/show/242876053-the-manipulated-human",
+          "source": "kobo99"
         }
       ]
     },
@@ -118,6 +223,30 @@
           "count": 1,
           "url": "https://www.kobo.com/tw/zh/ebook/ooizsb40aDyfxOd8ga1MDw",
           "source": "page"
+        },
+        {
+          "platform": "books",
+          "name": "博客來",
+          "score": 4.5,
+          "count": 3,
+          "url": "https://www.books.com.tw/products/E050366360",
+          "source": "kobo99"
+        },
+        {
+          "platform": "goodreads",
+          "name": "Goodreads",
+          "score": 3.9,
+          "count": 361,
+          "url": "https://www.goodreads.com/book/show/217182457",
+          "source": "kobo99"
+        },
+        {
+          "platform": "amazon",
+          "name": "Amazon",
+          "score": 4.7,
+          "count": 119,
+          "url": "https://www.amazon.com/dp/B0DC67WTMK",
+          "source": "kobo99"
         }
       ]
     },
@@ -147,6 +276,22 @@
           "source": "page"
         },
         {
+          "platform": "readmoo",
+          "name": "讀墨",
+          "score": 3.4,
+          "count": 7,
+          "url": "https://kobo99.com/",
+          "source": "kobo99"
+        },
+        {
+          "platform": "goodreads",
+          "name": "Goodreads",
+          "score": 3.61,
+          "count": 76,
+          "url": "https://www.goodreads.com/book/show/220177602",
+          "source": "kobo99"
+        },
+        {
           "platform": "amazon",
           "name": "Amazon",
           "score": 4.2,
@@ -172,6 +317,38 @@
           "count": 3,
           "url": "https://www.kobo.com/tw/zh/ebook/r2T-tDhKujOK9pt1o2sFdQ",
           "source": "page"
+        },
+        {
+          "platform": "books",
+          "name": "博客來",
+          "score": 4.5,
+          "count": 16,
+          "url": "https://www.books.com.tw/products/E050361551",
+          "source": "kobo99"
+        },
+        {
+          "platform": "readmoo",
+          "name": "讀墨",
+          "score": 4.5,
+          "count": 35,
+          "url": "https://kobo99.com/",
+          "source": "kobo99"
+        },
+        {
+          "platform": "goodreads",
+          "name": "Goodreads",
+          "score": 3.88,
+          "count": 547437,
+          "url": "https://www.goodreads.com/book/show/231819058",
+          "source": "kobo99"
+        },
+        {
+          "platform": "amazon",
+          "name": "Amazon",
+          "score": 4.2,
+          "count": 171863,
+          "url": "https://www.amazon.com/dp/B0F77XYNSQ",
+          "source": "kobo99"
         }
       ]
     },
@@ -185,12 +362,28 @@
       "rank": 9,
       "ratings": [
         {
+          "platform": "books",
+          "name": "博客來",
+          "score": 2.0,
+          "count": 1,
+          "url": "https://www.books.com.tw/products/E050362605",
+          "source": "kobo99"
+        },
+        {
           "platform": "goodreads",
           "name": "Goodreads",
           "score": 4.01,
           "count": 37708,
           "url": "https://www.goodreads.com/book/show/34466958-bullshit-jobs",
           "source": "page"
+        },
+        {
+          "platform": "amazon",
+          "name": "Amazon",
+          "score": 4.0,
+          "count": 21,
+          "url": "https://www.amazon.com/dp/B08VN7JWGM",
+          "source": "kobo99"
         }
       ]
     },
@@ -202,7 +395,32 @@
       "list_price": 366,
       "sale_price": 311,
       "rank": 10,
-      "ratings": []
+      "ratings": [
+        {
+          "platform": "books",
+          "name": "博客來",
+          "score": 4.5,
+          "count": 3,
+          "url": "https://www.books.com.tw/products/E050336055",
+          "source": "kobo99"
+        },
+        {
+          "platform": "goodreads",
+          "name": "Goodreads",
+          "score": 4.29,
+          "count": 5314,
+          "url": "https://www.goodreads.com/book/show/236765",
+          "source": "kobo99"
+        },
+        {
+          "platform": "amazon",
+          "name": "Amazon",
+          "score": 4.6,
+          "count": 1964,
+          "url": "https://www.amazon.com/dp/B000FC0Q0C",
+          "source": "kobo99"
+        }
+      ]
     }
   ]
 }

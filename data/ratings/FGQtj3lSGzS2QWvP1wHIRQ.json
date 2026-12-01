@@ -25,5 +25,25 @@
       "url": "https://www.kobo.com/tw/zh/ebook/FGQtj3lSGzS2QWvP1wHIRQ",
       "via": "apify"
     }
+  },
+  "kobo99": {
+    "fetched_at": "2026-12-01T22:05:54+00:00",
+    "ratings": {
+      "books": {
+        "score": 4.5,
+        "count": 3,
+        "url": "https://www.books.com.tw/products/E050336055"
+      },
+      "goodreads": {
+        "score": 4.29,
+        "count": 5314,
+        "url": "https://www.goodreads.com/book/show/236765"
+      },
+      "amazon": {
+        "score": 4.6,
+        "count": 1964,
+        "url": "https://www.amazon.com/dp/B000FC0Q0C"
+      }
+    }
   }
 }
