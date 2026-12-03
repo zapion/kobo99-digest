@@ -15,7 +15,17 @@
       "cover_url": "https://cdn.kobo.com/book-images/c51b9c9d-e694-4ff9-949c-ccda6b41ed2e/300/300/False/a7gZjaFS-TK6b6Ktw9Q-FA.jpg",
       "list_price": 413,
       "sale_price": 99,
-      "sale_date": "2026-12-03"
+      "sale_date": "2026-12-03",
+      "ratings": [
+        {
+          "platform": "books",
+          "name": "博客來",
+          "score": 4.5,
+          "count": 1,
+          "url": "https://www.books.com.tw/products/E050118200",
+          "source": "page"
+        }
+      ]
     },
     {
       "title": "Peopleware：腦力密集產業的人才管理之道（經典紀念版）",
@@ -24,7 +34,25 @@
       "cover_url": "https://cdn.kobo.com/book-images/55c42d8c-860a-4500-8f91-ec79d695d08d/300/300/False/peopleware-5.jpg",
       "list_price": 340,
       "sale_price": 99,
-      "sale_date": "2026-12-04"
+      "sale_date": "2026-12-04",
+      "ratings": [
+        {
+          "platform": "goodreads",
+          "name": "Goodreads",
+          "score": 4.14,
+          "count": 9996,
+          "url": "https://www.goodreads.com/book/show/67825.Peopleware",
+          "source": "page"
+        },
+        {
+          "platform": "amazon",
+          "name": "Amazon",
+          "score": 4.4,
+          "count": 1197,
+          "url": "https://www.amazon.com/dp/0321934113",
+          "source": "page"
+        }
+      ]
     },
     {
       "title": "白话零信任",
@@ -33,7 +61,8 @@
       "cover_url": "https://cdn.kobo.com/book-images/d6df1d37-d165-480f-b51f-4780cc44a118/300/300/False/1hXxd1TORzOaw8_8IbmPjQ.jpg",
       "list_price": 310,
       "sale_price": 99,
-      "sale_date": "2026-12-04"
+      "sale_date": "2026-12-04",
+      "ratings": []
     },
     {
       "title": "漫長的告別【偵探馬羅系列最高傑作】—獨家收錄村上春樹日版譯後記",
@@ -42,7 +71,33 @@
       "cover_url": "https://cdn.kobo.com/book-images/5257bbff-e4b3-4b1c-a348-4bb9232023dc/300/300/False/XLhDu0VEsTelw23pLGEnhw.jpg",
       "list_price": 266,
       "sale_price": 99,
-      "sale_date": "2026-12-05"
+      "sale_date": "2026-12-05",
+      "ratings": [
+        {
+          "platform": "books",
+          "name": "博客來",
+          "score": 4.0,
+          "count": 11,
+          "url": "https://www.books.com.tw/products/E050106910",
+          "source": "page"
+        },
+        {
+          "platform": "goodreads",
+          "name": "Goodreads",
+          "score": 4.19,
+          "count": 49078,
+          "url": "https://www.goodreads.com/book/show/952218.Long_Goodbye",
+          "source": "page"
+        },
+        {
+          "platform": "amazon",
+          "name": "Amazon",
+          "score": 4.3,
+          "count": 5902,
+          "url": "https://www.amazon.com/dp/0394757688",
+          "source": "page"
+        }
+      ]
     },
     {
       "title": "23對染色體",
@@ -51,7 +106,33 @@
       "cover_url": "https://cdn.kobo.com/book-images/ba5e0f2a-8cc8-45fc-a2f3-be69b3851600/300/300/False/_DmxvBuMnjC6LrhmA0i94Q.jpg",
       "list_price": 360,
       "sale_price": 99,
-      "sale_date": "2026-12-06"
+      "sale_date": "2026-12-06",
+      "ratings": [
+        {
+          "platform": "books",
+          "name": "博客來",
+          "score": 4.0,
+          "count": 1,
+          "url": "https://www.books.com.tw/products/E050116752",
+          "source": "page"
+        },
+        {
+          "platform": "goodreads",
+          "name": "Goodreads",
+          "score": 4.06,
+          "count": 28791,
+          "url": "https://www.goodreads.com/book/show/419918",
+          "source": "page"
+        },
+        {
+          "platform": "amazon",
+          "name": "Amazon",
+          "score": 4.4,
+          "count": 1948,
+          "url": "https://www.amazon.com/dp/0060894083",
+          "source": "page"
+        }
+      ]
     },
     {
       "title": "如果國家是100人島～東大生讓『經濟學』變好玩的秒懂筆記",
@@ -60,7 +141,25 @@
       "cover_url": "https://cdn.kobo.com/book-images/36f587c1-733f-40ac-a5fe-adf1c92e23da/300/300/False/va_Ewpr1jTGaUVPO998a7g.jpg",
       "list_price": 385,
       "sale_price": 99,
-      "sale_date": "2026-12-07"
+      "sale_date": "2026-12-07",
+      "ratings": [
+        {
+          "platform": "goodreads",
+          "name": "Goodreads",
+          "score": 4.0,
+          "count": 2,
+          "url": "https://www.goodreads.com/book/show/204581611-100",
+          "source": "search"
+        },
+        {
+          "platform": "amazon",
+          "name": "Amazon",
+          "score": 4.4,
+          "count": 488,
+          "url": "https://www.amazon.co.jp/dp/480140099X",
+          "source": "page"
+        }
+      ]
     },
     {
       "title": "危險心智",
@@ -69,7 +168,8 @@
       "cover_url": "https://cdn.kobo.com/book-images/c77e2e72-d71e-4874-9a08-a407df59489d/300/300/False/g-1l2TVd2Dm9qrw78jTuMg.jpg",
       "list_price": 364,
       "sale_price": 99,
-      "sale_date": "2026-12-08"
+      "sale_date": "2026-12-08",
+      "ratings": []
     },
     {
       "title": "動動天才",
@@ -78,7 +178,8 @@
       "cover_url": "https://cdn.kobo.com/book-images/c5358429-3aed-4f2a-afdf-1b7f243cd96d/300/300/False/SVu_2iIjjz6yhHVTAu7iaw.jpg",
       "list_price": 294,
       "sale_price": 99,
-      "sale_date": "2026-12-09"
+      "sale_date": "2026-12-09",
+      "ratings": []
     }
   ]
 }

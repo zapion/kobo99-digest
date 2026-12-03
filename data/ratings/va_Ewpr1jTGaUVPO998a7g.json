@@ -1,0 +1,41 @@
+{
+  "kobo_id": "va_Ewpr1jTGaUVPO998a7g",
+  "title": "如果國家是100人島～東大生讓『經濟學』變好玩的秒懂筆記",
+  "hints": {
+    "original_title": "東大生が日本を100人の島に例えたら面白いほど経済がわかった！",
+    "original_author": "ムギタロー"
+  },
+  "platforms": {
+    "goodreads": {
+      "platform": "goodreads",
+      "fetched_at": "2026-12-03T02:21:55+00:00",
+      "status": "search_reported",
+      "url": "https://www.goodreads.com/book/show/204581611-100",
+      "matched_title": "如果國家是100人島～東大生讓『經濟學』變好玩的秒懂筆記",
+      "score": 4.0,
+      "count": 2
+    },
+    "books": {
+      "platform": "books",
+      "fetched_at": "2026-12-03T02:21:55+00:00",
+      "status": "not_found"
+    },
+    "amazon": {
+      "platform": "amazon",
+      "fetched_at": "2026-12-03T02:21:55+00:00",
+      "status": "ok",
+      "url": "https://www.amazon.co.jp/dp/480140099X",
+      "matched_title": "東大生が日本を100人の島に例えたら 面白いほど経済がわかった! (サンクチュアリ出版)",
+      "score": 4.4,
+      "count": 488,
+      "via": "apify"
+    },
+    "kobo": {
+      "platform": "kobo",
+      "fetched_at": "2026-12-03T02:21:55+00:00",
+      "status": "no_rating",
+      "url": "https://www.kobo.com/tw/zh/ebook/va_Ewpr1jTGaUVPO998a7g",
+      "via": "apify"
+    }
+  }
+}

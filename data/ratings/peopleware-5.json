@@ -1,0 +1,43 @@
+{
+  "kobo_id": "peopleware-5",
+  "title": "Peopleware：腦力密集產業的人才管理之道（經典紀念版）",
+  "hints": {
+    "original_title": "Peopleware: Productive Projects and Teams",
+    "original_author": "Tom DeMarco, Timothy Lister"
+  },
+  "platforms": {
+    "goodreads": {
+      "platform": "goodreads",
+      "fetched_at": "2026-12-03T02:21:55+00:00",
+      "status": "ok",
+      "url": "https://www.goodreads.com/book/show/67825.Peopleware",
+      "matched_title": "Peopleware: Productive Projects and Teams",
+      "score": 4.14,
+      "count": 9996
+    },
+    "books": {
+      "platform": "books",
+      "fetched_at": "2026-12-03T02:21:55+00:00",
+      "status": "no_rating",
+      "url": "https://www.books.com.tw/products/0010872982",
+      "via": "apify"
+    },
+    "amazon": {
+      "platform": "amazon",
+      "fetched_at": "2026-12-03T02:21:55+00:00",
+      "status": "ok",
+      "url": "https://www.amazon.com/dp/0321934113",
+      "matched_title": "Peopleware: Productive Projects and Teams (3rd Edition)",
+      "score": 4.4,
+      "count": 1197,
+      "via": "apify"
+    },
+    "kobo": {
+      "platform": "kobo",
+      "fetched_at": "2026-12-03T02:21:55+00:00",
+      "status": "no_rating",
+      "url": "https://www.kobo.com/tw/zh/ebook/peopleware-5",
+      "via": "apify"
+    }
+  }
+}

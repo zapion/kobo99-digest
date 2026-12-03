@@ -8,12 +8,14 @@
   "platforms": {
     "goodreads": {
       "platform": "goodreads",
-      "fetched_at": "2026-11-19T02:22:13+00:00",
-      "status": "not_found"
+      "fetched_at": "2026-12-03T02:21:55+00:00",
+      "status": "blocked",
+      "url": "https://www.goodreads.com/book/show/115747869",
+      "detail": "www.goodreads.com already blocked us this run"
     },
     "books": {
       "platform": "books",
-      "fetched_at": "2026-11-19T02:22:13+00:00",
+      "fetched_at": "2026-12-03T02:21:55+00:00",
       "status": "low_confidence",
       "tried": [
         {
@@ -22,18 +24,18 @@
           "authors": [
             "宮玉振"
           ],
-          "confidence": 0.55
+          "confidence": 0.6
         }
       ]
     },
     "amazon": {
       "platform": "amazon",
-      "fetched_at": "2026-11-19T02:22:13+00:00",
+      "fetched_at": "2026-12-03T02:21:55+00:00",
       "status": "not_found"
     },
     "kobo": {
       "platform": "kobo",
-      "fetched_at": "2026-11-19T02:22:13+00:00",
+      "fetched_at": "2026-12-03T02:21:55+00:00",
       "status": "no_rating",
       "url": "https://www.kobo.com/tw/zh/ebook/Oyh8j_L5zjO7lKmrOglFGg",
       "via": "apify"

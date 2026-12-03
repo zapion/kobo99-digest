@@ -1,0 +1,34 @@
+{
+  "kobo_id": "SVu_2iIjjz6yhHVTAu7iaw",
+  "title": "動動天才",
+  "hints": {
+    "original_title": "「動き」の天才になる!：筋トレ・ストレッチ以前の運動センスを高める方法",
+    "original_author": "JIDAI"
+  },
+  "platforms": {
+    "goodreads": {
+      "platform": "goodreads",
+      "fetched_at": "2026-12-03T02:21:55+00:00",
+      "status": "not_found"
+    },
+    "books": {
+      "platform": "books",
+      "fetched_at": "2026-12-03T02:21:55+00:00",
+      "status": "no_rating",
+      "url": "https://www.books.com.tw/products/E050276341",
+      "via": "apify"
+    },
+    "amazon": {
+      "platform": "amazon",
+      "fetched_at": "2026-12-03T02:21:55+00:00",
+      "status": "not_found"
+    },
+    "kobo": {
+      "platform": "kobo",
+      "fetched_at": "2026-12-03T02:21:55+00:00",
+      "status": "no_rating",
+      "url": "https://www.kobo.com/tw/zh/ebook/SVu_2iIjjz6yhHVTAu7iaw",
+      "via": "apify"
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "kobo_id": "g-1l2TVd2Dm9qrw78jTuMg",
+  "title": "危險心智",
+  "hints": {
+    "original_title": "Dangerous Minds: A Forensic Psychiatrist's Quest to Understand Violence",
+    "original_author": "Taj Nathan"
+  },
+  "platforms": {
+    "goodreads": {
+      "platform": "goodreads",
+      "fetched_at": "2026-12-03T02:21:55+00:00",
+      "status": "not_found"
+    },
+    "books": {
+      "platform": "books",
+      "fetched_at": "2026-12-03T02:21:55+00:00",
+      "status": "no_rating",
+      "url": "https://www.books.com.tw/products/E050212845",
+      "via": "apify"
+    },
+    "amazon": {
+      "platform": "amazon",
+      "fetched_at": "2026-12-03T02:21:55+00:00",
+      "status": "not_found"
+    }
+  }
+}

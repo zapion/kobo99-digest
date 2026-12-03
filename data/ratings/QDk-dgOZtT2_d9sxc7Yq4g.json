@@ -27,12 +27,17 @@
     },
     "amazon": {
       "platform": "amazon",
-      "fetched_at": "2026-11-19T02:22:13+00:00",
-      "status": "not_found"
+      "fetched_at": "2026-12-03T02:21:55+00:00",
+      "status": "ok",
+      "url": "https://www.amazon.com/dp/B00NF3ZZJA",
+      "matched_title": "Rich Kids: How to Raise Our Children to Be Happy and Successful in Life",
+      "score": 4.7,
+      "count": 299,
+      "via": "apify"
     },
     "kobo": {
       "platform": "kobo",
-      "fetched_at": "2026-11-19T02:22:13+00:00",
+      "fetched_at": "2026-12-03T02:21:55+00:00",
       "status": "no_rating",
       "url": "https://www.kobo.com/tw/zh/ebook/QDk-dgOZtT2_d9sxc7Yq4g",
       "via": "apify"

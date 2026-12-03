@@ -8,7 +8,7 @@
   "platforms": {
     "goodreads": {
       "platform": "goodreads",
-      "fetched_at": "2026-11-19T02:22:13+00:00",
+      "fetched_at": "2026-12-03T02:21:55+00:00",
       "status": "not_found"
     },
     "books": {
@@ -23,7 +23,7 @@
     },
     "amazon": {
       "platform": "amazon",
-      "fetched_at": "2026-11-19T02:22:13+00:00",
+      "fetched_at": "2026-12-03T02:21:55+00:00",
       "status": "no_rating",
       "url": "https://www.amazon.com/dp/B0DZG4L1GH",
       "via": "apify"

@@ -3,18 +3,30 @@
   "title": "論點思考",
   "hints": {
     "original_title": "論点思考",
-    "original_author": "内田 和成"
+    "original_author": "内田和成"
   },
   "platforms": {
     "goodreads": {
       "platform": "goodreads",
-      "fetched_at": "2026-11-19T02:22:13+00:00",
-      "status": "not_found"
+      "fetched_at": "2026-12-03T02:21:55+00:00",
+      "status": "blocked",
+      "url": "https://www.goodreads.com/book/show/30626537",
+      "detail": "www.goodreads.com already blocked us this run"
     },
     "books": {
       "platform": "books",
-      "fetched_at": "2026-11-19T02:22:13+00:00",
-      "status": "not_found"
+      "fetched_at": "2026-12-03T02:21:55+00:00",
+      "status": "low_confidence",
+      "tried": [
+        {
+          "url": "https://www.books.com.tw/products/0010630909",
+          "title": "BCG思維方式經典叢書",
+          "authors": [
+            "內田和成,御立尚資"
+          ],
+          "confidence": 0.3
+        }
+      ]
     },
     "amazon": {
       "platform": "amazon",

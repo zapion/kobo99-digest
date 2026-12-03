@@ -1,0 +1,46 @@
+{
+  "kobo_id": "_DmxvBuMnjC6LrhmA0i94Q",
+  "title": "23對染色體",
+  "hints": {
+    "original_title": "Genome: The Autobiography of a Species in 23 Chapters",
+    "original_author": "Matt Ridley"
+  },
+  "platforms": {
+    "goodreads": {
+      "platform": "goodreads",
+      "fetched_at": "2026-12-03T02:21:55+00:00",
+      "status": "ok",
+      "url": "https://www.goodreads.com/book/show/419918",
+      "matched_title": "Genome: The Autobiography of Species in 23 Chapters",
+      "score": 4.06,
+      "count": 28791
+    },
+    "books": {
+      "platform": "books",
+      "fetched_at": "2026-12-03T02:21:55+00:00",
+      "status": "ok",
+      "url": "https://www.books.com.tw/products/E050116752",
+      "matched_title": "23對染色體 (電子書)",
+      "score": 4.0,
+      "count": 1,
+      "via": "apify"
+    },
+    "amazon": {
+      "platform": "amazon",
+      "fetched_at": "2026-12-03T02:21:55+00:00",
+      "status": "ok",
+      "url": "https://www.amazon.com/dp/0060894083",
+      "matched_title": "Genome: The Autobiography of a Species in 23 Chapters",
+      "score": 4.4,
+      "count": 1948,
+      "via": "apify"
+    },
+    "kobo": {
+      "platform": "kobo",
+      "fetched_at": "2026-12-03T02:21:55+00:00",
+      "status": "no_rating",
+      "url": "https://www.kobo.com/tw/zh/ebook/_DmxvBuMnjC6LrhmA0i94Q",
+      "via": "apify"
+    }
+  }
+}

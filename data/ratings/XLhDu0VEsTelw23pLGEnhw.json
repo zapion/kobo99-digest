@@ -1,0 +1,46 @@
+{
+  "kobo_id": "XLhDu0VEsTelw23pLGEnhw",
+  "title": "漫長的告別【偵探馬羅系列最高傑作】—獨家收錄村上春樹日版譯後記",
+  "hints": {
+    "original_title": "The Long Goodbye",
+    "original_author": "Raymond Chandler"
+  },
+  "platforms": {
+    "goodreads": {
+      "platform": "goodreads",
+      "fetched_at": "2026-12-03T02:21:55+00:00",
+      "status": "ok",
+      "url": "https://www.goodreads.com/book/show/952218.Long_Goodbye",
+      "matched_title": "The Long Goodbye (Philip Marlowe, #6)",
+      "score": 4.19,
+      "count": 49078
+    },
+    "books": {
+      "platform": "books",
+      "fetched_at": "2026-12-03T02:21:55+00:00",
+      "status": "ok",
+      "url": "https://www.books.com.tw/products/E050106910",
+      "matched_title": "漫長的告別【偵探馬羅系列最高傑作】 (電子書)",
+      "score": 4.0,
+      "count": 11,
+      "via": "apify"
+    },
+    "amazon": {
+      "platform": "amazon",
+      "fetched_at": "2026-12-03T02:21:55+00:00",
+      "status": "ok",
+      "url": "https://www.amazon.com/dp/0394757688",
+      "matched_title": "The Long Goodbye (A Philip Marlowe Novel)",
+      "score": 4.3,
+      "count": 5902,
+      "via": "apify"
+    },
+    "kobo": {
+      "platform": "kobo",
+      "fetched_at": "2026-12-03T02:21:55+00:00",
+      "status": "no_rating",
+      "url": "https://www.kobo.com/tw/zh/ebook/XLhDu0VEsTelw23pLGEnhw",
+      "via": "apify"
+    }
+  }
+}

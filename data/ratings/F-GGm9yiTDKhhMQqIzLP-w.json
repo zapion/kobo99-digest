@@ -8,8 +8,12 @@
   "platforms": {
     "goodreads": {
       "platform": "goodreads",
-      "fetched_at": "2026-11-19T02:22:13+00:00",
-      "status": "not_found"
+      "fetched_at": "2026-12-03T02:21:55+00:00",
+      "status": "search_reported",
+      "url": "https://www.goodreads.com/book/show/4477.Complications",
+      "matched_title": "Complications: A Surgeon's Notes on an Imperfect Science",
+      "score": 4.28,
+      "count": 53707
     },
     "books": {
       "platform": "books",
@@ -23,12 +27,17 @@
     },
     "amazon": {
       "platform": "amazon",
-      "fetched_at": "2026-11-19T02:22:13+00:00",
-      "status": "not_found"
+      "fetched_at": "2026-12-03T02:21:55+00:00",
+      "status": "ok",
+      "url": "https://www.amazon.com/dp/B003L1ZZFU",
+      "matched_title": "Complications: A Surgeon's Notes on an Imperfect Science",
+      "score": 4.6,
+      "count": 6036,
+      "via": "apify"
     },
     "kobo": {
       "platform": "kobo",
-      "fetched_at": "2026-11-19T02:22:13+00:00",
+      "fetched_at": "2026-12-03T02:21:55+00:00",
       "status": "no_rating",
       "url": "https://www.kobo.com/tw/zh/ebook/F-GGm9yiTDKhhMQqIzLP-w",
       "via": "apify"

@@ -1,0 +1,35 @@
+{
+  "kobo_id": "1hXxd1TORzOaw8_8IbmPjQ",
+  "title": "白话零信任",
+  "hints": {
+    "original_title": "白话零信任",
+    "original_author": "冀托"
+  },
+  "platforms": {
+    "goodreads": {
+      "platform": "goodreads",
+      "fetched_at": "2026-12-03T02:21:55+00:00",
+      "status": "not_found"
+    },
+    "books": {
+      "platform": "books",
+      "fetched_at": "2026-12-03T02:21:55+00:00",
+      "status": "low_confidence",
+      "tried": [
+        {
+          "url": "https://www.books.com.tw/products/CN11780449",
+          "title": "白話零信任",
+          "authors": [
+            "冀托"
+          ],
+          "confidence": 0.8
+        }
+      ]
+    },
+    "amazon": {
+      "platform": "amazon",
+      "fetched_at": "2026-12-03T02:21:55+00:00",
+      "status": "not_found"
+    }
+  }
+}

@@ -37,17 +37,17 @@
           "platform": "goodreads",
           "name": "Goodreads",
           "score": 4.28,
-          "count": 53823,
-          "url": "https://www.goodreads.com/book/show/127894197",
-          "source": "kobo99"
+          "count": 53707,
+          "url": "https://www.goodreads.com/book/show/4477.Complications",
+          "source": "search"
         },
         {
           "platform": "amazon",
           "name": "Amazon",
           "score": 4.6,
-          "count": 6026,
+          "count": 6036,
           "url": "https://www.amazon.com/dp/B003L1ZZFU",
-          "source": "kobo99"
+          "source": "page"
         }
       ]
     },
@@ -292,7 +292,7 @@
           "score": 4.7,
           "count": 299,
           "url": "https://www.amazon.com/dp/B00NF3ZZJA",
-          "source": "kobo99"
+          "source": "page"
         }
       ]
     }
