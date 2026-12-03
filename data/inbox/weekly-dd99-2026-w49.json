@@ -1,0 +1,84 @@
+{
+  "slug": "weekly-dd99-2026-w49",
+  "kind": "dd99",
+  "label": "一週99書單",
+  "url": "https://www.kobo.com/zh/blog/weekly-dd99-2026-w49",
+  "title": "【今日 99】不懂如何失敗，就不懂如何成功！《不受傷創業》教你建立持續獲利的成功事業！限時99元，購書去",
+  "period_start": "2026-12-03",
+  "period_end": "2026-12-09",
+  "promo_code": null,
+  "books": [
+    {
+      "title": "不受傷創業",
+      "description": "",
+      "kobo_url": "https://www.kobo.com/tw/zh/ebook/a7gZjaFS-TK6b6Ktw9Q-FA",
+      "cover_url": "https://cdn.kobo.com/book-images/c51b9c9d-e694-4ff9-949c-ccda6b41ed2e/300/300/False/a7gZjaFS-TK6b6Ktw9Q-FA.jpg",
+      "list_price": 413,
+      "sale_price": 99,
+      "sale_date": "2026-12-03"
+    },
+    {
+      "title": "Peopleware：腦力密集產業的人才管理之道（經典紀念版）",
+      "description": "",
+      "kobo_url": "https://www.kobo.com/tw/zh/ebook/peopleware-5",
+      "cover_url": "https://cdn.kobo.com/book-images/55c42d8c-860a-4500-8f91-ec79d695d08d/300/300/False/peopleware-5.jpg",
+      "list_price": 340,
+      "sale_price": 99,
+      "sale_date": "2026-12-04"
+    },
+    {
+      "title": "白话零信任",
+      "description": "",
+      "kobo_url": "https://www.kobo.com/tw/zh/ebook/1hXxd1TORzOaw8_8IbmPjQ",
+      "cover_url": "https://cdn.kobo.com/book-images/d6df1d37-d165-480f-b51f-4780cc44a118/300/300/False/1hXxd1TORzOaw8_8IbmPjQ.jpg",
+      "list_price": 310,
+      "sale_price": 99,
+      "sale_date": "2026-12-04"
+    },
+    {
+      "title": "漫長的告別【偵探馬羅系列最高傑作】—獨家收錄村上春樹日版譯後記",
+      "description": "",
+      "kobo_url": "https://www.kobo.com/tw/zh/ebook/XLhDu0VEsTelw23pLGEnhw",
+      "cover_url": "https://cdn.kobo.com/book-images/5257bbff-e4b3-4b1c-a348-4bb9232023dc/300/300/False/XLhDu0VEsTelw23pLGEnhw.jpg",
+      "list_price": 266,
+      "sale_price": 99,
+      "sale_date": "2026-12-05"
+    },
+    {
+      "title": "23對染色體",
+      "description": "",
+      "kobo_url": "https://www.kobo.com/tw/zh/ebook/_DmxvBuMnjC6LrhmA0i94Q",
+      "cover_url": "https://cdn.kobo.com/book-images/ba5e0f2a-8cc8-45fc-a2f3-be69b3851600/300/300/False/_DmxvBuMnjC6LrhmA0i94Q.jpg",
+      "list_price": 360,
+      "sale_price": 99,
+      "sale_date": "2026-12-06"
+    },
+    {
+      "title": "如果國家是100人島～東大生讓『經濟學』變好玩的秒懂筆記",
+      "description": "",
+      "kobo_url": "https://www.kobo.com/tw/zh/ebook/va_Ewpr1jTGaUVPO998a7g",
+      "cover_url": "https://cdn.kobo.com/book-images/36f587c1-733f-40ac-a5fe-adf1c92e23da/300/300/False/va_Ewpr1jTGaUVPO998a7g.jpg",
+      "list_price": 385,
+      "sale_price": 99,
+      "sale_date": "2026-12-07"
+    },
+    {
+      "title": "危險心智",
+      "description": "",
+      "kobo_url": "https://www.kobo.com/tw/zh/ebook/g-1l2TVd2Dm9qrw78jTuMg",
+      "cover_url": "https://cdn.kobo.com/book-images/c77e2e72-d71e-4874-9a08-a407df59489d/300/300/False/g-1l2TVd2Dm9qrw78jTuMg.jpg",
+      "list_price": 364,
+      "sale_price": 99,
+      "sale_date": "2026-12-08"
+    },
+    {
+      "title": "動動天才",
+      "description": "",
+      "kobo_url": "https://www.kobo.com/tw/zh/ebook/SVu_2iIjjz6yhHVTAu7iaw",
+      "cover_url": "https://cdn.kobo.com/book-images/c5358429-3aed-4f2a-afdf-1b7f243cd96d/300/300/False/SVu_2iIjjz6yhHVTAu7iaw.jpg",
+      "list_price": 294,
+      "sale_price": 99,
+      "sale_date": "2026-12-09"
+    }
+  ]
+}
