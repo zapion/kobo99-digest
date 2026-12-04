@@ -30,5 +30,20 @@
       "url": "https://www.kobo.com/tw/zh/ebook/SVu_2iIjjz6yhHVTAu7iaw",
       "via": "apify"
     }
+  },
+  "kobo99": {
+    "fetched_at": "2026-12-04T13:51:01+00:00",
+    "ratings": {
+      "readmoo": {
+        "score": 3.0,
+        "count": 1,
+        "url": "https://kobo99.com/"
+      },
+      "amazon": {
+        "score": 4.0,
+        "count": 204,
+        "url": "https://www.amazon.co.jp/dp/4814203012"
+      }
+    }
   }
 }

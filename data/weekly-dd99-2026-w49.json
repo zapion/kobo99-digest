@@ -18,12 +18,44 @@
       "sale_date": "2026-12-03",
       "ratings": [
         {
+          "platform": "kobo",
+          "name": "Kobo",
+          "score": 5.0,
+          "count": 2,
+          "url": "https://www.kobo.com/tw/zh/ebook/a7gZjaFS-TK6b6Ktw9Q-FA",
+          "source": "kobo99"
+        },
+        {
           "platform": "books",
           "name": "博客來",
           "score": 4.5,
           "count": 1,
           "url": "https://www.books.com.tw/products/E050118200",
           "source": "page"
+        },
+        {
+          "platform": "readmoo",
+          "name": "讀墨",
+          "score": 4.6,
+          "count": 8,
+          "url": "https://kobo99.com/",
+          "source": "kobo99"
+        },
+        {
+          "platform": "goodreads",
+          "name": "Goodreads",
+          "score": 4.13,
+          "count": 505,
+          "url": "https://www.goodreads.com/book/show/54500037",
+          "source": "kobo99"
+        },
+        {
+          "platform": "amazon",
+          "name": "Amazon",
+          "score": 4.6,
+          "count": 173,
+          "url": "https://www.amazon.com/dp/B08CD3V6Y2",
+          "source": "kobo99"
         }
       ]
     },
@@ -36,6 +68,22 @@
       "sale_price": 99,
       "sale_date": "2026-12-04",
       "ratings": [
+        {
+          "platform": "kobo",
+          "name": "Kobo",
+          "score": 5.0,
+          "count": 1,
+          "url": "https://www.kobo.com/tw/zh/ebook/peopleware-5",
+          "source": "kobo99"
+        },
+        {
+          "platform": "readmoo",
+          "name": "讀墨",
+          "score": 4.6,
+          "count": 8,
+          "url": "https://kobo99.com/",
+          "source": "kobo99"
+        },
         {
           "platform": "goodreads",
           "name": "Goodreads",
@@ -82,6 +130,14 @@
           "source": "page"
         },
         {
+          "platform": "readmoo",
+          "name": "讀墨",
+          "score": 4.4,
+          "count": 74,
+          "url": "https://kobo99.com/",
+          "source": "kobo99"
+        },
+        {
           "platform": "goodreads",
           "name": "Goodreads",
           "score": 4.19,
@@ -109,12 +165,28 @@
       "sale_date": "2026-12-06",
       "ratings": [
         {
+          "platform": "kobo",
+          "name": "Kobo",
+          "score": 4.5,
+          "count": 4,
+          "url": "https://www.kobo.com/tw/zh/ebook/_DmxvBuMnjC6LrhmA0i94Q",
+          "source": "kobo99"
+        },
+        {
           "platform": "books",
           "name": "博客來",
           "score": 4.0,
           "count": 1,
           "url": "https://www.books.com.tw/products/E050116752",
           "source": "page"
+        },
+        {
+          "platform": "readmoo",
+          "name": "讀墨",
+          "score": 4.4,
+          "count": 8,
+          "url": "https://kobo99.com/",
+          "source": "kobo99"
         },
         {
           "platform": "goodreads",
@@ -144,6 +216,30 @@
       "sale_date": "2026-12-07",
       "ratings": [
         {
+          "platform": "kobo",
+          "name": "Kobo",
+          "score": 4.2,
+          "count": 5,
+          "url": "https://www.kobo.com/tw/zh/ebook/va_Ewpr1jTGaUVPO998a7g",
+          "source": "kobo99"
+        },
+        {
+          "platform": "books",
+          "name": "博客來",
+          "score": 5.0,
+          "count": 7,
+          "url": "https://www.books.com.tw/products/E050195173",
+          "source": "kobo99"
+        },
+        {
+          "platform": "readmoo",
+          "name": "讀墨",
+          "score": 4.9,
+          "count": 14,
+          "url": "https://kobo99.com/",
+          "source": "kobo99"
+        },
+        {
           "platform": "goodreads",
           "name": "Goodreads",
           "score": 4.0,
@@ -169,7 +265,32 @@
       "list_price": 364,
       "sale_price": 99,
       "sale_date": "2026-12-08",
-      "ratings": []
+      "ratings": [
+        {
+          "platform": "readmoo",
+          "name": "讀墨",
+          "score": 4.7,
+          "count": 6,
+          "url": "https://kobo99.com/",
+          "source": "kobo99"
+        },
+        {
+          "platform": "goodreads",
+          "name": "Goodreads",
+          "score": 4.06,
+          "count": 215,
+          "url": "https://www.goodreads.com/book/show/58557307",
+          "source": "kobo99"
+        },
+        {
+          "platform": "amazon",
+          "name": "Amazon",
+          "score": 4.4,
+          "count": 215,
+          "url": "https://www.amazon.com/dp/B0B4JGMPTJ",
+          "source": "kobo99"
+        }
+      ]
     },
     {
       "title": "動動天才",
@@ -179,7 +300,24 @@
       "list_price": 294,
       "sale_price": 99,
       "sale_date": "2026-12-09",
-      "ratings": []
+      "ratings": [
+        {
+          "platform": "readmoo",
+          "name": "讀墨",
+          "score": 3.0,
+          "count": 1,
+          "url": "https://kobo99.com/",
+          "source": "kobo99"
+        },
+        {
+          "platform": "amazon",
+          "name": "Amazon",
+          "score": 4.0,
+          "count": 204,
+          "url": "https://www.amazon.co.jp/dp/4814203012",
+          "source": "kobo99"
+        }
+      ]
     }
   ]
 }

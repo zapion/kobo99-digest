@@ -39,5 +39,30 @@
       "url": "https://www.kobo.com/tw/zh/ebook/peopleware-5",
       "via": "apify"
     }
+  },
+  "kobo99": {
+    "fetched_at": "2026-12-04T13:51:01+00:00",
+    "ratings": {
+      "kobo": {
+        "score": 5.0,
+        "count": 1,
+        "url": "https://www.kobo.com/tw/zh/ebook/peopleware-5"
+      },
+      "readmoo": {
+        "score": 4.6,
+        "count": 8,
+        "url": "https://kobo99.com/"
+      },
+      "goodreads": {
+        "score": 4.14,
+        "count": 9996,
+        "url": "https://www.goodreads.com/book/show/67825"
+      },
+      "amazon": {
+        "score": 4.4,
+        "count": 1197,
+        "url": "https://www.amazon.com/dp/B00DY5A8X2"
+      }
+    }
   }
 }

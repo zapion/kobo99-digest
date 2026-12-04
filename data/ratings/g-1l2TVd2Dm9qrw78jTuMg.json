@@ -22,6 +22,33 @@
       "platform": "amazon",
       "fetched_at": "2026-12-03T02:21:55+00:00",
       "status": "not_found"
+    },
+    "kobo": {
+      "platform": "kobo",
+      "fetched_at": "2026-12-04T13:51:01+00:00",
+      "status": "no_rating",
+      "url": "https://www.kobo.com/tw/zh/ebook/g-1l2TVd2Dm9qrw78jTuMg",
+      "via": "apify"
+    }
+  },
+  "kobo99": {
+    "fetched_at": "2026-12-04T13:51:01+00:00",
+    "ratings": {
+      "readmoo": {
+        "score": 4.7,
+        "count": 6,
+        "url": "https://kobo99.com/"
+      },
+      "goodreads": {
+        "score": 4.06,
+        "count": 215,
+        "url": "https://www.goodreads.com/book/show/58557307"
+      },
+      "amazon": {
+        "score": 4.4,
+        "count": 215,
+        "url": "https://www.amazon.com/dp/B0B4JGMPTJ"
+      }
     }
   }
 }
