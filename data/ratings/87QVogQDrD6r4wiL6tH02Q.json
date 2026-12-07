@@ -8,18 +8,10 @@
   "platforms": {
     "goodreads": {
       "platform": "goodreads",
-      "fetched_at": "2026-11-23T02:32:03+00:00",
-      "status": "low_confidence",
-      "tried": [
-        {
-          "url": "https://www.goodreads.com/book/show/213395504",
-          "title": "The Art of Uncertainty: How to Navigate Chance, Ignorance, Risk and Luck",
-          "authors": [
-            "David Spiegelhalter"
-          ],
-          "confidence": 0.0
-        }
-      ]
+      "fetched_at": "2026-12-07T02:31:59+00:00",
+      "status": "blocked",
+      "url": "https://www.goodreads.com/book/show/213395504",
+      "detail": "www.goodreads.com already blocked us this run"
     },
     "books": {
       "platform": "books",
@@ -43,7 +35,7 @@
     },
     "kobo": {
       "platform": "kobo",
-      "fetched_at": "2026-11-23T02:32:03+00:00",
+      "fetched_at": "2026-12-07T02:31:59+00:00",
       "status": "no_rating",
       "url": "https://www.kobo.com/tw/zh/ebook/87QVogQDrD6r4wiL6tH02Q",
       "via": "apify"

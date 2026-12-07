@@ -357,9 +357,9 @@
           "platform": "books",
           "name": "博客來",
           "score": 5.0,
-          "count": 14,
-          "url": "https://www.books.com.tw/products/0011061170",
-          "source": "kobo99"
+          "count": 16,
+          "url": "https://www.books.com.tw/products/E050353652",
+          "source": "page"
         },
         {
           "platform": "readmoo",
@@ -368,6 +368,14 @@
           "count": 93,
           "url": "https://kobo99.com/",
           "source": "kobo99"
+        },
+        {
+          "platform": "amazon",
+          "name": "Amazon",
+          "score": 4.5,
+          "count": 186901,
+          "url": "https://www.amazon.com/dp/0593798430",
+          "source": "page"
         }
       ]
     },

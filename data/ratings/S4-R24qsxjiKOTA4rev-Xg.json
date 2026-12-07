@@ -1,0 +1,37 @@
+{
+  "kobo_id": "S4-R24qsxjiKOTA4rev-Xg",
+  "title": "每天用得到的心理學",
+  "hints": {
+    "original_title": "毎日使える、必ず役立つ心理学",
+    "original_author": "サラ・トムリー"
+  },
+  "platforms": {
+    "goodreads": {
+      "platform": "goodreads",
+      "fetched_at": "2026-12-07T02:31:59+00:00",
+      "status": "not_found"
+    },
+    "books": {
+      "platform": "books",
+      "fetched_at": "2026-12-07T02:31:59+00:00",
+      "status": "not_found"
+    },
+    "amazon": {
+      "platform": "amazon",
+      "fetched_at": "2026-12-07T02:31:59+00:00",
+      "status": "ok",
+      "url": "https://www.amazon.co.jp/dp/4309248217",
+      "matched_title": "毎日使える、必ず役立つ心理学",
+      "score": 4.2,
+      "count": 10,
+      "via": "apify"
+    },
+    "kobo": {
+      "platform": "kobo",
+      "fetched_at": "2026-12-07T02:31:59+00:00",
+      "status": "no_rating",
+      "url": "https://www.kobo.com/tw/zh/ebook/S4-R24qsxjiKOTA4rev-Xg",
+      "via": "apify"
+    }
+  }
+}

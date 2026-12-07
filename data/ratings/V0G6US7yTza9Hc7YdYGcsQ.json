@@ -1,0 +1,39 @@
+{
+  "kobo_id": "V0G6US7yTza9Hc7YdYGcsQ",
+  "title": "剝皮殺人魔艾德蓋恩",
+  "hints": {
+    "original_title": "Deviant: The Shocking True Story of Ed Gein, The Original \"Psycho\"",
+    "original_author": "Harold Schechter"
+  },
+  "platforms": {
+    "goodreads": {
+      "platform": "goodreads",
+      "fetched_at": "2026-12-07T02:31:59+00:00",
+      "status": "blocked",
+      "url": "https://www.goodreads.com/book/show/391281.Deviant",
+      "detail": "www.goodreads.com already blocked us this run"
+    },
+    "books": {
+      "platform": "books",
+      "fetched_at": "2026-12-07T02:31:59+00:00",
+      "status": "ok",
+      "url": "https://www.books.com.tw/products/0011066091",
+      "matched_title": "剝皮殺人魔艾德蓋恩",
+      "score": 4.0,
+      "count": 1,
+      "via": "apify"
+    },
+    "amazon": {
+      "platform": "amazon",
+      "fetched_at": "2026-12-07T02:31:59+00:00",
+      "status": "not_found"
+    },
+    "kobo": {
+      "platform": "kobo",
+      "fetched_at": "2026-12-07T02:31:59+00:00",
+      "status": "no_rating",
+      "url": "https://www.kobo.com/tw/zh/ebook/V0G6US7yTza9Hc7YdYGcsQ",
+      "via": "apify"
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "kobo_id": "7JLD6KFgWDyp0Y5e40N9Fg",
+  "title": "龍紋身的女孩【千禧三部曲1．全球破億犯罪經典】",
+  "hints": {
+    "original_title": "Män som hatar kvinnor",
+    "original_author": "Stieg Larsson"
+  },
+  "platforms": {
+    "goodreads": {
+      "platform": "goodreads",
+      "fetched_at": "2026-12-07T02:31:59+00:00",
+      "status": "ok",
+      "url": "https://www.goodreads.com/book/show/5505343-m-n-som-hatar-kvinnor",
+      "matched_title": "Män som hatar kvinnor (Millennium, #1)",
+      "score": 4.18,
+      "count": 3550917
+    },
+    "books": {
+      "platform": "books",
+      "fetched_at": "2026-12-07T02:31:59+00:00",
+      "status": "ok",
+      "url": "https://www.books.com.tw/products/0011058489",
+      "matched_title": "龍紋身的女孩【千禧三部曲1．全球破億犯罪經典】",
+      "score": 5.0,
+      "count": 5,
+      "via": "apify"
+    },
+    "amazon": {
+      "platform": "amazon",
+      "fetched_at": "2026-12-07T02:31:59+00:00",
+      "status": "low_confidence",
+      "tried": [
+        {
+          "url": "https://www.amazon.com/dp/B00ZVOUFE6",
+          "title": "Man Som Hatar Kvinnor (Millennium, 1) by Stieg Larsson (2005) Paperback",
+          "authors": [
+            "Stieg Larsson"
+          ],
+          "confidence": 0.8
+        }
+      ]
+    },
+    "kobo": {
+      "platform": "kobo",
+      "fetched_at": "2026-12-07T02:31:59+00:00",
+      "status": "no_rating",
+      "url": "https://www.kobo.com/tw/zh/ebook/7JLD6KFgWDyp0Y5e40N9Fg",
+      "via": "apify"
+    }
+  }
+}

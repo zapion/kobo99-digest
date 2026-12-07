@@ -1,0 +1,50 @@
+{
+  "kobo_id": "_HEVFtIhyjyTHxTN9o_p7g",
+  "title": "雖然討厭我爸，但還是要一起喝蛤仔湯",
+  "hints": {
+    "original_title": "酔うと化け物になる父がつらい",
+    "original_author": "菊池真理子"
+  },
+  "platforms": {
+    "goodreads": {
+      "platform": "goodreads",
+      "fetched_at": "2026-12-07T02:31:59+00:00",
+      "status": "not_found"
+    },
+    "books": {
+      "platform": "books",
+      "fetched_at": "2026-12-07T02:31:59+00:00",
+      "status": "low_confidence",
+      "tried": [
+        {
+          "url": "https://www.books.com.tw/products/0010851275",
+          "title": "我的家住著趕不走的怪物 (全)【博客來獨家書衣版】",
+          "authors": [
+            "菊池真理子"
+          ],
+          "confidence": 0.6
+        },
+        {
+          "url": "https://www.books.com.tw/products/0010851271",
+          "title": "我的家住著趕不走的怪物 (全)",
+          "authors": [
+            "菊池真理子"
+          ],
+          "confidence": 0.6
+        }
+      ]
+    },
+    "amazon": {
+      "platform": "amazon",
+      "fetched_at": "2026-12-07T02:31:59+00:00",
+      "status": "not_found"
+    },
+    "kobo": {
+      "platform": "kobo",
+      "fetched_at": "2026-12-07T02:31:59+00:00",
+      "status": "no_rating",
+      "url": "https://www.kobo.com/tw/zh/ebook/_HEVFtIhyjyTHxTN9o_p7g",
+      "via": "apify"
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "kobo_id": "ZwdVoa4hlDyWAyM5vbeLVQ",
+  "title": "領導者習慣",
+  "hints": {
+    "original_title": "The Leader Habit: Master the Skills You Need to Lead in Just Minutes a Day",
+    "original_author": "Martin Lanik"
+  },
+  "platforms": {
+    "goodreads": {
+      "platform": "goodreads",
+      "fetched_at": "2026-12-07T02:31:59+00:00",
+      "status": "ok",
+      "url": "https://www.goodreads.com/book/show/37507371-the-leader-habit",
+      "matched_title": "The Leader Habit: Master the Skills You Need to Lead—In Just Minutes a Day",
+      "score": 3.82,
+      "count": 259
+    },
+    "books": {
+      "platform": "books",
+      "fetched_at": "2026-12-07T02:31:59+00:00",
+      "status": "not_found"
+    },
+    "amazon": {
+      "platform": "amazon",
+      "fetched_at": "2026-12-07T02:31:59+00:00",
+      "status": "ok",
+      "url": "https://www.amazon.com/dp/0814439349",
+      "matched_title": "The Leader Habit: Master the Skills You Need to Lead--in Just Minutes a Day",
+      "score": 4.3,
+      "count": 138,
+      "via": "apify"
+    },
+    "kobo": {
+      "platform": "kobo",
+      "fetched_at": "2026-12-07T02:31:59+00:00",
+      "status": "no_rating",
+      "url": "https://www.kobo.com/tw/zh/ebook/ZwdVoa4hlDyWAyM5vbeLVQ",
+      "via": "apify"
+    }
+  }
+}

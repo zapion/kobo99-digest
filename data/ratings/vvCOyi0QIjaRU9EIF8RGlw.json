@@ -8,18 +8,10 @@
   "platforms": {
     "goodreads": {
       "platform": "goodreads",
-      "fetched_at": "2026-11-23T02:32:03+00:00",
-      "status": "low_confidence",
-      "tried": [
-        {
-          "url": "https://www.goodreads.com/book/show/231108743",
-          "title": "Intentional: How to Finish What You Start",
-          "authors": [
-            "Chris   Bailey"
-          ],
-          "confidence": 0.0
-        }
-      ]
+      "fetched_at": "2026-12-07T02:31:59+00:00",
+      "status": "blocked",
+      "url": "https://www.goodreads.com/book/show/231108743",
+      "detail": "www.goodreads.com already blocked us this run"
     },
     "books": {
       "platform": "books",

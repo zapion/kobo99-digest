@@ -8,29 +8,27 @@
   "platforms": {
     "goodreads": {
       "platform": "goodreads",
-      "fetched_at": "2026-11-23T02:32:03+00:00",
+      "fetched_at": "2026-12-07T02:31:59+00:00",
       "status": "not_found"
     },
     "books": {
       "platform": "books",
-      "fetched_at": "2026-11-23T02:32:03+00:00",
-      "status": "low_confidence",
-      "tried": [
-        {
-          "url": "https://www.books.com.tw/products/0011061170",
-          "title": "寫信的人【台灣獨家獻禮：致讀者心形郵簡】",
-          "authors": [
-            "維吉尼亞．伊凡斯"
-          ],
-          "confidence": 0.8
-        }
-      ]
+      "fetched_at": "2026-12-07T02:31:59+00:00",
+      "status": "ok",
+      "url": "https://www.books.com.tw/products/E050353652",
+      "matched_title": "寫信的人 (電子書)",
+      "score": 5.0,
+      "count": 16,
+      "via": "apify"
     },
     "amazon": {
       "platform": "amazon",
-      "fetched_at": "2026-11-23T02:32:03+00:00",
-      "status": "no_rating",
-      "url": "https://www.amazon.com/dp/7521787889",
+      "fetched_at": "2026-12-07T02:31:59+00:00",
+      "status": "ok",
+      "url": "https://www.amazon.com/dp/0593798430",
+      "matched_title": "The Correspondent: A Novel",
+      "score": 4.5,
+      "count": 186901,
       "via": "apify"
     },
     "kobo": {

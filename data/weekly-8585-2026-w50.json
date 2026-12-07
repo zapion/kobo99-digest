@@ -15,7 +15,8 @@
       "cover_url": "https://cdn.kobo.com/book-images/93f4c3f0-8252-49c5-9c6d-9efc675fc34e/300/300/False/FbWUGuNF9jSZmnaEFlzMWA.jpg",
       "list_price": 306,
       "sale_price": 260,
-      "rank": 1
+      "rank": 1,
+      "ratings": []
     },
     {
       "title": "以成為強大商務人士為目標的我",
@@ -24,7 +25,8 @@
       "cover_url": "https://cdn.kobo.com/book-images/4102e1c9-dad4-48a8-a7e2-80b22b537527/300/300/False/uLqv25zbzDmk_YlRyFGacQ.jpg",
       "list_price": 282,
       "sale_price": 240,
-      "rank": 2
+      "rank": 2,
+      "ratings": []
     },
     {
       "title": "八萬小時職涯複利",
@@ -33,7 +35,25 @@
       "cover_url": "https://cdn.kobo.com/book-images/e26a3c93-062c-42e8-ab71-c4d9237f7193/300/300/False/pn9DIR_CLzWlTHZ-8PezCw.jpg",
       "list_price": 287,
       "sale_price": 244,
-      "rank": 3
+      "rank": 3,
+      "ratings": [
+        {
+          "platform": "goodreads",
+          "name": "Goodreads",
+          "score": 3.88,
+          "count": 2522,
+          "url": "https://www.goodreads.com/book/show/33844107-80-000-hours",
+          "source": "page"
+        },
+        {
+          "platform": "amazon",
+          "name": "Amazon",
+          "score": 3.9,
+          "count": 110,
+          "url": "https://www.amazon.com/dp/059398109X",
+          "source": "page"
+        }
+      ]
     },
     {
       "title": "主管這麼爛，但我照樣開心上班",
@@ -42,7 +62,8 @@
       "cover_url": "https://cdn.kobo.com/book-images/002eb8dc-7252-468f-b345-29256bbe6f02/300/300/False/PWugBHr7WD6DigQbsfVsXw.jpg",
       "list_price": 272,
       "sale_price": 231,
-      "rank": 4
+      "rank": 4,
+      "ratings": []
     },
     {
       "title": "當閱讀外包給AI",
@@ -51,7 +72,8 @@
       "cover_url": "https://cdn.kobo.com/book-images/cdcc27a1-3c3c-4261-8027-c9fbe3b38f45/300/300/False/ai-ai-58.jpg",
       "list_price": 297,
       "sale_price": 252,
-      "rank": 5
+      "rank": 5,
+      "ratings": []
     },
     {
       "title": "領導者習慣",
@@ -60,7 +82,25 @@
       "cover_url": "https://cdn.kobo.com/book-images/787d61d8-39e4-420c-b835-6a38d1938db1/300/300/False/ZwdVoa4hlDyWAyM5vbeLVQ.jpg",
       "list_price": 309,
       "sale_price": 263,
-      "rank": 6
+      "rank": 6,
+      "ratings": [
+        {
+          "platform": "goodreads",
+          "name": "Goodreads",
+          "score": 3.82,
+          "count": 259,
+          "url": "https://www.goodreads.com/book/show/37507371-the-leader-habit",
+          "source": "page"
+        },
+        {
+          "platform": "amazon",
+          "name": "Amazon",
+          "score": 4.3,
+          "count": 138,
+          "url": "https://www.amazon.com/dp/0814439349",
+          "source": "page"
+        }
+      ]
     },
     {
       "title": "每天用得到的心理學",
@@ -69,7 +109,17 @@
       "cover_url": "https://cdn.kobo.com/book-images/675321a3-f79e-416e-84fa-102c377fdfe6/300/300/False/S4-R24qsxjiKOTA4rev-Xg.jpg",
       "list_price": 250,
       "sale_price": 212,
-      "rank": 7
+      "rank": 7,
+      "ratings": [
+        {
+          "platform": "amazon",
+          "name": "Amazon",
+          "score": 4.2,
+          "count": 10,
+          "url": "https://www.amazon.co.jp/dp/4309248217",
+          "source": "page"
+        }
+      ]
     },
     {
       "title": "雖然討厭我爸，但還是要一起喝蛤仔湯",
@@ -78,7 +128,8 @@
       "cover_url": "https://cdn.kobo.com/book-images/80b16c20-19a5-4202-9662-fa6a50e7b831/300/300/False/_HEVFtIhyjyTHxTN9o_p7g.jpg",
       "list_price": 255,
       "sale_price": 217,
-      "rank": 8
+      "rank": 8,
+      "ratings": []
     },
     {
       "title": "龍紋身的女孩【千禧三部曲1．全球破億犯罪經典】",
@@ -87,7 +138,25 @@
       "cover_url": "https://cdn.kobo.com/book-images/2b40f55f-9345-4d8e-b6ce-ebdd3ca60be9/300/300/False/7JLD6KFgWDyp0Y5e40N9Fg.jpg",
       "list_price": 250,
       "sale_price": 212,
-      "rank": 9
+      "rank": 9,
+      "ratings": [
+        {
+          "platform": "books",
+          "name": "博客來",
+          "score": 5.0,
+          "count": 5,
+          "url": "https://www.books.com.tw/products/0011058489",
+          "source": "page"
+        },
+        {
+          "platform": "goodreads",
+          "name": "Goodreads",
+          "score": 4.18,
+          "count": 3550917,
+          "url": "https://www.goodreads.com/book/show/5505343-m-n-som-hatar-kvinnor",
+          "source": "page"
+        }
+      ]
     },
     {
       "title": "剝皮殺人魔艾德蓋恩",
@@ -96,7 +165,17 @@
       "cover_url": "https://cdn.kobo.com/book-images/0340e921-9997-4974-b838-aa775bdb9170/300/300/False/V0G6US7yTza9Hc7YdYGcsQ.jpg",
       "list_price": 274,
       "sale_price": 233,
-      "rank": 10
+      "rank": 10,
+      "ratings": [
+        {
+          "platform": "books",
+          "name": "博客來",
+          "score": 4.0,
+          "count": 1,
+          "url": "https://www.books.com.tw/products/0011066091",
+          "source": "page"
+        }
+      ]
     }
   ]
 }

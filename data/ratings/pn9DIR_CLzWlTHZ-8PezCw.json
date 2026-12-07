@@ -1,0 +1,41 @@
+{
+  "kobo_id": "pn9DIR_CLzWlTHZ-8PezCw",
+  "title": "八萬小時職涯複利",
+  "hints": {
+    "original_title": "80,000 Hours: How to Have a Fulfilling Career That Does Good",
+    "original_author": "Benjamin Todd"
+  },
+  "platforms": {
+    "goodreads": {
+      "platform": "goodreads",
+      "fetched_at": "2026-12-07T02:31:59+00:00",
+      "status": "ok",
+      "url": "https://www.goodreads.com/book/show/33844107-80-000-hours",
+      "matched_title": "80,000 Hours",
+      "score": 3.88,
+      "count": 2522
+    },
+    "books": {
+      "platform": "books",
+      "fetched_at": "2026-12-07T02:31:59+00:00",
+      "status": "not_found"
+    },
+    "amazon": {
+      "platform": "amazon",
+      "fetched_at": "2026-12-07T02:31:59+00:00",
+      "status": "ok",
+      "url": "https://www.amazon.com/dp/059398109X",
+      "matched_title": "80,000 Hours: How to Have a Fulfilling Career That Does Good",
+      "score": 3.9,
+      "count": 110,
+      "via": "apify"
+    },
+    "kobo": {
+      "platform": "kobo",
+      "fetched_at": "2026-12-07T02:31:59+00:00",
+      "status": "no_rating",
+      "url": "https://www.kobo.com/tw/zh/ebook/pn9DIR_CLzWlTHZ-8PezCw",
+      "via": "apify"
+    }
+  }
+}
