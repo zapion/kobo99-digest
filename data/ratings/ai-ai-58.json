@@ -25,5 +25,30 @@
       "url": "https://www.kobo.com/tw/zh/ebook/ai-ai-58",
       "via": "apify"
     }
+  },
+  "kobo99": {
+    "fetched_at": "2026-12-08T15:02:37+00:00",
+    "ratings": {
+      "books": {
+        "score": 4.0,
+        "count": 2,
+        "url": "https://www.books.com.tw/products/E050363413"
+      },
+      "readmoo": {
+        "score": 3.0,
+        "count": 1,
+        "url": "https://kobo99.com/"
+      },
+      "goodreads": {
+        "score": 3.69,
+        "count": 54,
+        "url": "https://www.goodreads.com/book/show/228255924"
+      },
+      "amazon": {
+        "score": 3.6,
+        "count": 3,
+        "url": "https://www.amazon.com/dp/B0G2H9XKP7"
+      }
+    }
   }
 }

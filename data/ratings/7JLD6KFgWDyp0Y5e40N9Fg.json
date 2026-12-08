@@ -47,5 +47,35 @@
       "url": "https://www.kobo.com/tw/zh/ebook/7JLD6KFgWDyp0Y5e40N9Fg",
       "via": "apify"
     }
+  },
+  "kobo99": {
+    "fetched_at": "2026-12-08T15:02:37+00:00",
+    "ratings": {
+      "kobo": {
+        "score": 5.0,
+        "count": 1,
+        "url": "https://www.kobo.com/tw/zh/ebook/7JLD6KFgWDyp0Y5e40N9Fg"
+      },
+      "books": {
+        "score": 5.0,
+        "count": 5,
+        "url": "https://www.books.com.tw/products/E050347243"
+      },
+      "readmoo": {
+        "score": 4.9,
+        "count": 57,
+        "url": "https://kobo99.com/"
+      },
+      "goodreads": {
+        "score": 4.18,
+        "count": 3551250,
+        "url": "https://www.goodreads.com/book/show/3323057-the-girl-with-the-dragon-tattoo"
+      },
+      "amazon": {
+        "score": 4.5,
+        "count": 36541,
+        "url": "https://www.amazon.com/dp/0307454541"
+      }
+    }
   }
 }

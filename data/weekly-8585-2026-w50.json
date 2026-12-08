@@ -16,7 +16,40 @@
       "list_price": 306,
       "sale_price": 260,
       "rank": 1,
-      "ratings": []
+      "ratings": [
+        {
+          "platform": "books",
+          "name": "博客來",
+          "score": 5.0,
+          "count": 1,
+          "url": "https://www.books.com.tw/products/E050361507",
+          "source": "kobo99"
+        },
+        {
+          "platform": "readmoo",
+          "name": "讀墨",
+          "score": 4.0,
+          "count": 1,
+          "url": "https://kobo99.com/",
+          "source": "kobo99"
+        },
+        {
+          "platform": "goodreads",
+          "name": "Goodreads",
+          "score": 4.19,
+          "count": 109,
+          "url": "https://www.goodreads.com/book/show/228065082",
+          "source": "kobo99"
+        },
+        {
+          "platform": "amazon",
+          "name": "Amazon",
+          "score": 4.1,
+          "count": 36,
+          "url": "https://www.amazon.com/dp/B0F647YTCH",
+          "source": "kobo99"
+        }
+      ]
     },
     {
       "title": "以成為強大商務人士為目標的我",
@@ -26,7 +59,32 @@
       "list_price": 282,
       "sale_price": 240,
       "rank": 2,
-      "ratings": []
+      "ratings": [
+        {
+          "platform": "books",
+          "name": "博客來",
+          "score": 5.0,
+          "count": 6,
+          "url": "https://www.books.com.tw/products/E050360297",
+          "source": "kobo99"
+        },
+        {
+          "platform": "goodreads",
+          "name": "Goodreads",
+          "score": 5.0,
+          "count": 1,
+          "url": "https://www.goodreads.com/book/show/261721272",
+          "source": "kobo99"
+        },
+        {
+          "platform": "amazon",
+          "name": "Amazon",
+          "score": 4.4,
+          "count": 430,
+          "url": "https://www.amazon.co.jp/dp/4478120374",
+          "source": "kobo99"
+        }
+      ]
     },
     {
       "title": "八萬小時職涯複利",
@@ -37,6 +95,30 @@
       "sale_price": 244,
       "rank": 3,
       "ratings": [
+        {
+          "platform": "kobo",
+          "name": "Kobo",
+          "score": 5.0,
+          "count": 1,
+          "url": "https://www.kobo.com/tw/zh/ebook/pn9DIR_CLzWlTHZ-8PezCw",
+          "source": "kobo99"
+        },
+        {
+          "platform": "books",
+          "name": "博客來",
+          "score": 5.0,
+          "count": 3,
+          "url": "https://www.books.com.tw/products/E050362712",
+          "source": "kobo99"
+        },
+        {
+          "platform": "readmoo",
+          "name": "讀墨",
+          "score": 4.5,
+          "count": 2,
+          "url": "https://kobo99.com/",
+          "source": "kobo99"
+        },
         {
           "platform": "goodreads",
           "name": "Goodreads",
@@ -73,7 +155,40 @@
       "list_price": 297,
       "sale_price": 252,
       "rank": 5,
-      "ratings": []
+      "ratings": [
+        {
+          "platform": "books",
+          "name": "博客來",
+          "score": 4.0,
+          "count": 2,
+          "url": "https://www.books.com.tw/products/E050363413",
+          "source": "kobo99"
+        },
+        {
+          "platform": "readmoo",
+          "name": "讀墨",
+          "score": 3.0,
+          "count": 1,
+          "url": "https://kobo99.com/",
+          "source": "kobo99"
+        },
+        {
+          "platform": "goodreads",
+          "name": "Goodreads",
+          "score": 3.69,
+          "count": 54,
+          "url": "https://www.goodreads.com/book/show/228255924",
+          "source": "kobo99"
+        },
+        {
+          "platform": "amazon",
+          "name": "Amazon",
+          "score": 3.6,
+          "count": 3,
+          "url": "https://www.amazon.com/dp/B0G2H9XKP7",
+          "source": "kobo99"
+        }
+      ]
     },
     {
       "title": "領導者習慣",
@@ -141,6 +256,14 @@
       "rank": 9,
       "ratings": [
         {
+          "platform": "kobo",
+          "name": "Kobo",
+          "score": 5.0,
+          "count": 1,
+          "url": "https://www.kobo.com/tw/zh/ebook/7JLD6KFgWDyp0Y5e40N9Fg",
+          "source": "kobo99"
+        },
+        {
           "platform": "books",
           "name": "博客來",
           "score": 5.0,
@@ -149,12 +272,28 @@
           "source": "page"
         },
         {
+          "platform": "readmoo",
+          "name": "讀墨",
+          "score": 4.9,
+          "count": 57,
+          "url": "https://kobo99.com/",
+          "source": "kobo99"
+        },
+        {
           "platform": "goodreads",
           "name": "Goodreads",
           "score": 4.18,
           "count": 3550917,
           "url": "https://www.goodreads.com/book/show/5505343-m-n-som-hatar-kvinnor",
           "source": "page"
+        },
+        {
+          "platform": "amazon",
+          "name": "Amazon",
+          "score": 4.5,
+          "count": 36541,
+          "url": "https://www.amazon.com/dp/0307454541",
+          "source": "kobo99"
         }
       ]
     },
@@ -174,6 +313,30 @@
           "count": 1,
           "url": "https://www.books.com.tw/products/0011066091",
           "source": "page"
+        },
+        {
+          "platform": "readmoo",
+          "name": "讀墨",
+          "score": 5.0,
+          "count": 2,
+          "url": "https://kobo99.com/",
+          "source": "kobo99"
+        },
+        {
+          "platform": "goodreads",
+          "name": "Goodreads",
+          "score": 3.93,
+          "count": 10573,
+          "url": "https://www.goodreads.com/book/show/391281",
+          "source": "kobo99"
+        },
+        {
+          "platform": "amazon",
+          "name": "Amazon",
+          "score": 4.4,
+          "count": 1702,
+          "url": "https://www.amazon.com/dp/B003L77UI4",
+          "source": "kobo99"
         }
       ]
     }
