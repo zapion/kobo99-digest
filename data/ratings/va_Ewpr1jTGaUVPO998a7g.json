@@ -8,10 +8,10 @@
   "platforms": {
     "goodreads": {
       "platform": "goodreads",
-      "fetched_at": "2026-12-03T02:21:55+00:00",
-      "status": "search_reported",
+      "fetched_at": "2026-12-10T02:22:07+00:00",
+      "status": "ok",
       "url": "https://www.goodreads.com/book/show/204581611-100",
-      "matched_title": "如果國家是100人島～東大生讓『經濟學』變好玩的秒懂筆記",
+      "matched_title": "如果國家是100人島～東大生讓『經濟學』變好玩的秒懂筆記 (Traditional Chinese Edition)",
       "score": 4.0,
       "count": 2
     },

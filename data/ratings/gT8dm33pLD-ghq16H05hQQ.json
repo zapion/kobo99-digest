@@ -1,0 +1,77 @@
+{
+  "kobo_id": "gT8dm33pLD-ghq16H05hQQ",
+  "title": "萬物簡史（上）：天地奇航",
+  "hints": {
+    "original_title": "A Short History of Nearly Everything",
+    "original_author": "Bill Bryson"
+  },
+  "platforms": {
+    "goodreads": {
+      "platform": "goodreads",
+      "fetched_at": "2026-12-10T02:22:07+00:00",
+      "status": "ok",
+      "url": "https://www.goodreads.com/book/show/21.A_Short_History_of_Nearly_Everything",
+      "matched_title": "A Short History of Nearly Everything",
+      "score": 4.21,
+      "count": 439932
+    },
+    "books": {
+      "platform": "books",
+      "fetched_at": "2026-12-10T02:22:07+00:00",
+      "status": "low_confidence",
+      "tried": [
+        {
+          "url": "https://www.books.com.tw/products/E050098205",
+          "title": "萬物簡史（上）：天地奇航 (電子書)",
+          "authors": [
+            "比爾．布萊森"
+          ],
+          "confidence": 0.0
+        },
+        {
+          "url": "https://www.books.com.tw/products/0010898200",
+          "title": "萬物簡史（上+下）",
+          "authors": [
+            "比爾．布萊森"
+          ],
+          "confidence": 0.5
+        }
+      ]
+    },
+    "amazon": {
+      "platform": "amazon",
+      "fetched_at": "2026-12-10T02:22:07+00:00",
+      "status": "ok",
+      "url": "https://www.amazon.com/dp/B005PRJSBK",
+      "matched_title": "A Short History of Nearly Everything: #1 International Bestseller",
+      "score": 4.6,
+      "count": 19978,
+      "via": "apify"
+    }
+  },
+  "kobo99": {
+    "fetched_at": "2026-12-10T02:22:07+00:00",
+    "ratings": {
+      "kobo": {
+        "score": 3.7,
+        "count": 3,
+        "url": "https://www.kobo.com/tw/zh/ebook/gT8dm33pLD-ghq16H05hQQ"
+      },
+      "books": {
+        "score": 4.5,
+        "count": 1,
+        "url": "https://www.books.com.tw/products/E050098205"
+      },
+      "readmoo": {
+        "score": 4.7,
+        "count": 46,
+        "url": "https://kobo99.com/"
+      },
+      "amazon": {
+        "score": 4.6,
+        "count": 19978,
+        "url": "https://www.amazon.com/dp/B000FBFNII"
+      }
+    }
+  }
+}

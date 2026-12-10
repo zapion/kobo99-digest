@@ -2,24 +2,18 @@
   "kobo_id": "top-1-netflix-40",
   "title": "沉睡的殺手",
   "hints": {
-    "original_title": "Anna O",
-    "original_author": "Matthew Blake"
+    "original_title": "Sleeping Murder",
+    "original_author": "Agatha Christie"
   },
   "platforms": {
     "goodreads": {
       "platform": "goodreads",
-      "fetched_at": "2026-11-26T02:22:19+00:00",
-      "status": "low_confidence",
-      "tried": [
-        {
-          "url": "https://www.goodreads.com/book/show/134221476",
-          "title": "Anna O",
-          "authors": [
-            "Matthew   Blake"
-          ],
-          "confidence": 0.0
-        }
-      ]
+      "fetched_at": "2026-12-10T02:22:07+00:00",
+      "status": "ok",
+      "url": "https://www.goodreads.com/book/show/3941466-sleeping-murder",
+      "matched_title": "Sleeping Murder",
+      "score": 4.0,
+      "count": 56697
     },
     "books": {
       "platform": "books",

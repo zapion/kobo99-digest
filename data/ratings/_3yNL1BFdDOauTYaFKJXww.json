@@ -1,0 +1,49 @@
+{
+  "kobo_id": "_3yNL1BFdDOauTYaFKJXww",
+  "title": "有趣到睡不著的演化",
+  "hints": {
+    "original_title": "面白くて眠れなくなる進化論",
+    "original_author": "長谷川英祐"
+  },
+  "platforms": {
+    "goodreads": {
+      "platform": "goodreads",
+      "fetched_at": "2026-12-10T02:22:07+00:00",
+      "status": "not_found"
+    },
+    "books": {
+      "platform": "books",
+      "fetched_at": "2026-12-10T02:22:07+00:00",
+      "status": "no_rating",
+      "url": "https://www.books.com.tw/products/0011017605",
+      "via": "apify"
+    },
+    "amazon": {
+      "platform": "amazon",
+      "fetched_at": "2026-12-10T02:22:07+00:00",
+      "status": "ok",
+      "url": "https://www.amazon.co.jp/dp/4569825982",
+      "matched_title": "面白くて眠れなくなる進化論",
+      "score": 4.0,
+      "count": 161,
+      "via": "apify"
+    },
+    "kobo": {
+      "platform": "kobo",
+      "fetched_at": "2026-12-10T02:22:07+00:00",
+      "status": "no_rating",
+      "url": "https://www.kobo.com/tw/zh/ebook/_3yNL1BFdDOauTYaFKJXww",
+      "via": "apify"
+    }
+  },
+  "kobo99": {
+    "fetched_at": "2026-12-10T02:22:07+00:00",
+    "ratings": {
+      "amazon": {
+        "score": 4.2,
+        "count": 20,
+        "url": "https://www.amazon.co.jp/dp/B01B409NRA"
+      }
+    }
+  }
+}

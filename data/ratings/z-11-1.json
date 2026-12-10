@@ -1,0 +1,54 @@
+{
+  "kobo_id": "z-11-1",
+  "title": "這樣管理Z世代",
+  "hints": {
+    "original_title": "若者に辞められると困るので、強く言えません：マネジャーの心の負担を減らす11のルール",
+    "original_author": "横山信弘"
+  },
+  "platforms": {
+    "goodreads": {
+      "platform": "goodreads",
+      "fetched_at": "2026-12-10T02:22:07+00:00",
+      "status": "not_found"
+    },
+    "books": {
+      "platform": "books",
+      "fetched_at": "2026-12-10T02:22:07+00:00",
+      "status": "no_rating",
+      "url": "https://www.books.com.tw/products/E050268247",
+      "via": "apify"
+    },
+    "amazon": {
+      "platform": "amazon",
+      "fetched_at": "2026-12-10T02:22:07+00:00",
+      "status": "ok",
+      "url": "https://www.amazon.co.jp/dp/B0CQZFX63W",
+      "matched_title": "若者に辞められると困るので、強く言えません―マネジャーの心の負担を減らす１１のルール",
+      "score": 4.0,
+      "count": 68,
+      "via": "apify"
+    },
+    "kobo": {
+      "platform": "kobo",
+      "fetched_at": "2026-12-10T02:22:07+00:00",
+      "status": "no_rating",
+      "url": "https://www.kobo.com/tw/zh/ebook/z-11-1",
+      "via": "apify"
+    }
+  },
+  "kobo99": {
+    "fetched_at": "2026-12-10T02:22:07+00:00",
+    "ratings": {
+      "readmoo": {
+        "score": 4.0,
+        "count": 1,
+        "url": "https://kobo99.com/"
+      },
+      "amazon": {
+        "score": 4.0,
+        "count": 68,
+        "url": "https://www.amazon.co.jp/dp/B0CQZFX63W"
+      }
+    }
+  }
+}

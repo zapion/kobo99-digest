@@ -8,18 +8,12 @@
   "platforms": {
     "goodreads": {
       "platform": "goodreads",
-      "fetched_at": "2026-11-26T02:22:19+00:00",
-      "status": "low_confidence",
-      "tried": [
-        {
-          "url": "https://www.goodreads.com/book/show/211222737",
-          "title": "You’re the Boss: Become the Manager You Want to Be (And Others Need)",
-          "authors": [
-            "Sabina Nawaz"
-          ],
-          "confidence": 0.0
-        }
-      ]
+      "fetched_at": "2026-12-10T02:22:07+00:00",
+      "status": "ok",
+      "url": "https://www.goodreads.com/book/show/211222737",
+      "matched_title": "You’re the Boss: Become the Manager You Want to Be (And Others Need)",
+      "score": 4.31,
+      "count": 136
     },
     "books": {
       "platform": "books",

@@ -1,0 +1,79 @@
+{
+  "kobo_id": "ai-139",
+  "title": "超越AI的思考架構",
+  "hints": {
+    "original_title": "Framers: Human Advantage in an Age of Technology and Turmoil",
+    "original_author": "Kenneth Cukier, Viktor Mayer-Schönberger, Francis de Véricourt"
+  },
+  "platforms": {
+    "goodreads": {
+      "platform": "goodreads",
+      "fetched_at": "2026-12-10T02:22:07+00:00",
+      "status": "low_confidence",
+      "tried": [
+        {
+          "url": "https://www.goodreads.com/book/show/55502856",
+          "title": "Framers: Human Advantage in an Age of Technology and Turmoil",
+          "authors": [
+            "Kenneth Cukier",
+            "Viktor Mayer-Schönberger",
+            "Francis de Véricourt"
+          ],
+          "confidence": 0.0
+        }
+      ]
+    },
+    "books": {
+      "platform": "books",
+      "fetched_at": "2026-12-10T02:22:07+00:00",
+      "status": "ok",
+      "url": "https://www.books.com.tw/products/E050178007",
+      "matched_title": "超越AI的思考架構 (電子書)",
+      "score": 5.0,
+      "count": 1,
+      "via": "apify"
+    },
+    "amazon": {
+      "platform": "amazon",
+      "fetched_at": "2026-12-10T02:22:07+00:00",
+      "status": "ok",
+      "url": "https://www.amazon.com/dp/B08JKPL48K",
+      "matched_title": "Framers: Human Advantage in an Age of Technology and Turmoil",
+      "score": 4.3,
+      "count": 186,
+      "via": "apify"
+    },
+    "kobo": {
+      "platform": "kobo",
+      "fetched_at": "2026-12-10T02:22:07+00:00",
+      "status": "no_rating",
+      "url": "https://www.kobo.com/tw/zh/ebook/ai-139",
+      "via": "apify"
+    }
+  },
+  "kobo99": {
+    "fetched_at": "2026-12-10T02:22:07+00:00",
+    "ratings": {
+      "books": {
+        "score": 5.0,
+        "count": 1,
+        "url": "https://www.books.com.tw/products/E050178007"
+      },
+      "readmoo": {
+        "score": 2.5,
+        "count": 2,
+        "url": "https://kobo99.com/"
+      },
+      "goodreads": {
+        "score": 3.52,
+        "count": 588,
+        "url": "https://www.goodreads.com/book/show/55502856"
+      },
+      "amazon": {
+        "score": 4.3,
+        "count": 186,
+        "url": "https://www.amazon.com/dp/B08JKPL48K"
+      }
+    }
+  }
+}

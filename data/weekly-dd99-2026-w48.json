@@ -95,10 +95,10 @@
         {
           "platform": "goodreads",
           "name": "Goodreads",
-          "score": 4.3,
-          "count": 135,
+          "score": 4.31,
+          "count": 136,
           "url": "https://www.goodreads.com/book/show/211222737",
-          "source": "kobo99"
+          "source": "page"
         },
         {
           "platform": "amazon",
@@ -253,10 +253,10 @@
         {
           "platform": "goodreads",
           "name": "Goodreads",
-          "score": 3.42,
-          "count": 32924,
-          "url": "https://www.goodreads.com/book/show/134221476",
-          "source": "kobo99"
+          "score": 4.0,
+          "count": 56697,
+          "url": "https://www.goodreads.com/book/show/3941466-sleeping-murder",
+          "source": "page"
         },
         {
           "platform": "amazon",
@@ -291,7 +291,7 @@
           "score": 3.36,
           "count": 232,
           "url": "https://www.goodreads.com/book/show/132905725",
-          "source": "kobo99"
+          "source": "page"
         },
         {
           "platform": "amazon",

@@ -1,0 +1,76 @@
+{
+  "kobo_id": "rsQ8w0X0BDKbffD12re_ow",
+  "title": "米奇7號【寄生上流金獎導演開拍！羅伯派汀森分飾8角】",
+  "hints": {
+    "original_title": "Mickey7",
+    "original_author": "Edward Ashton"
+  },
+  "platforms": {
+    "goodreads": {
+      "platform": "goodreads",
+      "fetched_at": "2026-12-10T02:22:07+00:00",
+      "status": "ok",
+      "url": "https://www.goodreads.com/book/show/57693457-mickey7",
+      "matched_title": "Mickey7 (Mickey7, #1)",
+      "score": 3.78,
+      "count": 66453
+    },
+    "books": {
+      "platform": "books",
+      "fetched_at": "2026-12-10T02:22:07+00:00",
+      "status": "ok",
+      "url": "https://www.books.com.tw/products/E050150326",
+      "matched_title": "米奇7號 (電子書)",
+      "score": 4.0,
+      "count": 10,
+      "via": "apify"
+    },
+    "amazon": {
+      "platform": "amazon",
+      "fetched_at": "2026-12-10T02:22:07+00:00",
+      "status": "ok",
+      "url": "https://www.amazon.com/dp/B092T7R689",
+      "matched_title": "Mickey7: A Novel",
+      "score": 4.3,
+      "count": 10081,
+      "via": "apify"
+    },
+    "kobo": {
+      "platform": "kobo",
+      "fetched_at": "2026-12-10T02:22:07+00:00",
+      "status": "no_rating",
+      "url": "https://www.kobo.com/tw/zh/ebook/rsQ8w0X0BDKbffD12re_ow",
+      "via": "apify"
+    }
+  },
+  "kobo99": {
+    "fetched_at": "2026-12-10T02:22:07+00:00",
+    "ratings": {
+      "kobo": {
+        "score": 3.7,
+        "count": 25,
+        "url": "https://www.kobo.com/tw/zh/ebook/rsQ8w0X0BDKbffD12re_ow"
+      },
+      "books": {
+        "score": 4.0,
+        "count": 10,
+        "url": "https://www.books.com.tw/products/E050150326"
+      },
+      "readmoo": {
+        "score": 4.3,
+        "count": 280,
+        "url": "https://kobo99.com/"
+      },
+      "goodreads": {
+        "score": 3.78,
+        "count": 66452,
+        "url": "https://www.goodreads.com/book/show/62030429"
+      },
+      "amazon": {
+        "score": 4.3,
+        "count": 10081,
+        "url": "https://www.amazon.com/dp/B092T7R689"
+      }
+    }
+  }
+}

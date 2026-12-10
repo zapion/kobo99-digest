@@ -2,13 +2,13 @@
   "kobo_id": "FMH1rqOqcjqwJ71fQEtLrA",
   "title": "熵減法則",
   "hints": {
-    "original_title": "熵减法则",
-    "original_author": "何圣君"
+    "original_title": "熵減法則",
+    "original_author": "何聖君"
   },
   "platforms": {
     "goodreads": {
       "platform": "goodreads",
-      "fetched_at": "2026-11-26T02:22:19+00:00",
+      "fetched_at": "2026-12-10T02:22:07+00:00",
       "status": "not_found"
     },
     "books": {
@@ -23,7 +23,7 @@
     },
     "amazon": {
       "platform": "amazon",
-      "fetched_at": "2026-11-26T02:22:19+00:00",
+      "fetched_at": "2026-12-10T02:22:07+00:00",
       "status": "no_rating",
       "url": "https://www.amazon.com/dp/B0CGTT21TY",
       "via": "apify"

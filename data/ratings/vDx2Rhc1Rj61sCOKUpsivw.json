@@ -3,12 +3,12 @@
   "title": "霧迷宮",
   "hints": {
     "original_author": "神谷悠",
-    "original_title": "霧迷宮・匣迷宮"
+    "original_title": "霧迷宮・匣迷宮 -京＆一平シリーズ 9- (白泉社文庫)"
   },
   "platforms": {
     "goodreads": {
       "platform": "goodreads",
-      "fetched_at": "2026-11-26T02:22:19+00:00",
+      "fetched_at": "2026-12-10T02:22:07+00:00",
       "status": "low_confidence",
       "tried": [
         {
@@ -23,19 +23,19 @@
     },
     "books": {
       "platform": "books",
-      "fetched_at": "2026-11-26T02:22:19+00:00",
+      "fetched_at": "2026-12-10T02:22:07+00:00",
       "status": "no_rating",
       "url": "https://www.books.com.tw/products/0011019042",
       "via": "apify"
     },
     "amazon": {
       "platform": "amazon",
-      "fetched_at": "2026-11-26T02:22:19+00:00",
+      "fetched_at": "2026-12-10T02:22:07+00:00",
       "status": "not_found"
     },
     "kobo": {
       "platform": "kobo",
-      "fetched_at": "2026-11-26T02:22:19+00:00",
+      "fetched_at": "2026-12-10T02:22:07+00:00",
       "status": "no_rating",
       "url": "https://www.kobo.com/tw/zh/ebook/vDx2Rhc1Rj61sCOKUpsivw",
       "via": "apify"

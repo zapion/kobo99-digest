@@ -2,7 +2,7 @@
   "kobo_id": "7G15KPiSPDaGX8ZpWy0Kkg",
   "title": "費瑪最後定理：尋找數學的聖杯",
   "hints": {
-    "original_title": "Fermat's Enigma: The Epic Quest to Solve the World's Greatest Mathematical Problem",
+    "original_title": "Fermat's Last Theorem",
     "original_author": "Simon Singh"
   },
   "platforms": {
@@ -17,7 +17,7 @@
     },
     "books": {
       "platform": "books",
-      "fetched_at": "2026-11-26T02:22:19+00:00",
+      "fetched_at": "2026-12-10T02:22:07+00:00",
       "status": "no_rating",
       "url": "https://www.books.com.tw/products/0011028228",
       "via": "apify"

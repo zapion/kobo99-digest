@@ -1,0 +1,32 @@
+{
+  "kobo_id": "pqXyn9enNz2Rc1ZEionA5Q",
+  "title": "开蒙：京剧常识与鉴赏一本通",
+  "hints": {
+    "original_title": "开蒙：京剧常识与鉴赏一本通",
+    "original_author": "张永和、张婧"
+  },
+  "platforms": {
+    "goodreads": {
+      "platform": "goodreads",
+      "fetched_at": "2026-12-10T02:22:07+00:00",
+      "status": "not_found"
+    },
+    "books": {
+      "platform": "books",
+      "fetched_at": "2026-12-10T02:22:07+00:00",
+      "status": "not_found"
+    },
+    "amazon": {
+      "platform": "amazon",
+      "fetched_at": "2026-12-10T02:22:07+00:00",
+      "status": "not_found"
+    },
+    "kobo": {
+      "platform": "kobo",
+      "fetched_at": "2026-12-10T02:22:07+00:00",
+      "status": "no_rating",
+      "url": "https://www.kobo.com/tw/zh/ebook/pqXyn9enNz2Rc1ZEionA5Q",
+      "via": "apify"
+    }
+  }
+}

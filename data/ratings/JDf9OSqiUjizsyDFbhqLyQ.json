@@ -8,22 +8,16 @@
   "platforms": {
     "goodreads": {
       "platform": "goodreads",
-      "fetched_at": "2026-11-26T02:22:19+00:00",
-      "status": "low_confidence",
-      "tried": [
-        {
-          "url": "https://www.goodreads.com/book/show/132905725",
-          "title": "The Long and the Short of it: The Science of Life Span and Aging by Jonathan Silvertown (2013-10-18)",
-          "authors": [
-            "Jonathan Silvertown"
-          ],
-          "confidence": 0.0
-        }
-      ]
+      "fetched_at": "2026-12-10T02:22:07+00:00",
+      "status": "ok",
+      "url": "https://www.goodreads.com/book/show/132905725",
+      "matched_title": "The Long and the Short of it: The Science of Life Span and Aging by Jonathan Silvertown (2013-10-18)",
+      "score": 3.36,
+      "count": 232
     },
     "books": {
       "platform": "books",
-      "fetched_at": "2026-11-26T02:22:19+00:00",
+      "fetched_at": "2026-12-10T02:22:07+00:00",
       "status": "no_rating",
       "url": "https://www.books.com.tw/products/0010939775",
       "via": "apify"
@@ -40,7 +34,7 @@
     },
     "kobo": {
       "platform": "kobo",
-      "fetched_at": "2026-11-26T02:22:19+00:00",
+      "fetched_at": "2026-12-10T02:22:07+00:00",
       "status": "no_rating",
       "url": "https://www.kobo.com/tw/zh/ebook/JDf9OSqiUjizsyDFbhqLyQ",
       "via": "apify"
