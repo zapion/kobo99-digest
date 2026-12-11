@@ -47,10 +47,17 @@
       "score": 4.6,
       "count": 19978,
       "via": "apify"
+    },
+    "kobo": {
+      "platform": "kobo",
+      "fetched_at": "2026-12-11T20:19:40+00:00",
+      "status": "no_rating",
+      "url": "https://www.kobo.com/tw/zh/ebook/gT8dm33pLD-ghq16H05hQQ",
+      "via": "apify"
     }
   },
   "kobo99": {
-    "fetched_at": "2026-12-10T02:22:07+00:00",
+    "fetched_at": "2026-12-11T20:19:40+00:00",
     "ratings": {
       "kobo": {
         "score": 3.7,
@@ -66,6 +73,11 @@
         "score": 4.7,
         "count": 46,
         "url": "https://kobo99.com/"
+      },
+      "goodreads": {
+        "score": 4.21,
+        "count": 439932,
+        "url": "https://www.goodreads.com/book/show/21.A_Short_History_of_Nearly_Everything"
       },
       "amazon": {
         "score": 4.6,
