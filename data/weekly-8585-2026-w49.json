@@ -36,18 +36,18 @@
         {
           "platform": "goodreads",
           "name": "Goodreads",
-          "score": 4.2,
-          "count": 179,
+          "score": 4.21,
+          "count": 184,
           "url": "https://www.goodreads.com/book/show/243757553",
-          "source": "kobo99"
+          "source": "page"
         },
         {
           "platform": "amazon",
           "name": "Amazon",
           "score": 4.7,
-          "count": 106,
+          "count": 111,
           "url": "https://www.amazon.com/dp/B0F3XY4Z2K",
-          "source": "kobo99"
+          "source": "page"
         }
       ]
     },
@@ -66,7 +66,7 @@
           "score": 5.0,
           "count": 1,
           "url": "https://www.books.com.tw/products/E050355225",
-          "source": "kobo99"
+          "source": "page"
         },
         {
           "platform": "readmoo",
@@ -117,7 +117,7 @@
           "score": 3.79,
           "count": 199,
           "url": "https://www.goodreads.com/book/show/199531692",
-          "source": "kobo99"
+          "source": "page"
         },
         {
           "platform": "amazon",
@@ -173,10 +173,10 @@
         {
           "platform": "amazon",
           "name": "Amazon",
-          "score": 5.0,
-          "count": 139,
-          "url": "https://www.amazon.com/dp/B0DTHWCNDY",
-          "source": "kobo99"
+          "score": 4.6,
+          "count": 9102,
+          "url": "https://www.amazon.com/dp/1984818325",
+          "source": "page"
         }
       ]
     },
@@ -236,17 +236,17 @@
           "platform": "goodreads",
           "name": "Goodreads",
           "score": 3.9,
-          "count": 361,
+          "count": 368,
           "url": "https://www.goodreads.com/book/show/217182457",
-          "source": "kobo99"
+          "source": "page"
         },
         {
           "platform": "amazon",
           "name": "Amazon",
           "score": 4.7,
-          "count": 119,
+          "count": 120,
           "url": "https://www.amazon.com/dp/B0DC67WTMK",
-          "source": "kobo99"
+          "source": "page"
         }
       ]
     },
@@ -288,8 +288,8 @@
           "name": "Goodreads",
           "score": 3.61,
           "count": 76,
-          "url": "https://www.goodreads.com/book/show/220177602",
-          "source": "kobo99"
+          "url": "https://www.goodreads.com/book/show/20504658",
+          "source": "page"
         },
         {
           "platform": "amazon",
@@ -322,9 +322,9 @@
           "platform": "books",
           "name": "博客來",
           "score": 4.5,
-          "count": 16,
-          "url": "https://www.books.com.tw/products/E050361551",
-          "source": "kobo99"
+          "count": 17,
+          "url": "https://www.books.com.tw/products/0011066049",
+          "source": "page"
         },
         {
           "platform": "readmoo",
@@ -338,17 +338,17 @@
           "platform": "goodreads",
           "name": "Goodreads",
           "score": 3.88,
-          "count": 547437,
+          "count": 552988,
           "url": "https://www.goodreads.com/book/show/231819058",
-          "source": "kobo99"
+          "source": "page"
         },
         {
           "platform": "amazon",
           "name": "Amazon",
           "score": 4.2,
-          "count": 171863,
+          "count": 172804,
           "url": "https://www.amazon.com/dp/B0F77XYNSQ",
-          "source": "kobo99"
+          "source": "page"
         }
       ]
     },
@@ -380,10 +380,10 @@
         {
           "platform": "amazon",
           "name": "Amazon",
-          "score": 4.0,
-          "count": 21,
-          "url": "https://www.amazon.com/dp/B08VN7JWGM",
-          "source": "kobo99"
+          "score": 4.4,
+          "count": 3331,
+          "url": "https://www.amazon.com/dp/1501143336",
+          "source": "page"
         }
       ]
     },
@@ -402,7 +402,7 @@
           "score": 4.5,
           "count": 3,
           "url": "https://www.books.com.tw/products/E050336055",
-          "source": "kobo99"
+          "source": "page"
         },
         {
           "platform": "goodreads",
@@ -416,9 +416,9 @@
           "platform": "amazon",
           "name": "Amazon",
           "score": 4.6,
-          "count": 1964,
-          "url": "https://www.amazon.com/dp/B000FC0Q0C",
-          "source": "kobo99"
+          "count": 1968,
+          "url": "https://www.amazon.com/dp/0684835398",
+          "source": "page"
         }
       ]
     }

@@ -1,0 +1,34 @@
+{
+  "kobo_id": "t-6bUMS9rjCaUY_4iou2cA",
+  "title": "地下之國",
+  "hints": {
+    "original_title": "Life and afterlife in ancient China",
+    "original_author": "Jessica Rawson"
+  },
+  "platforms": {
+    "goodreads": {
+      "platform": "goodreads",
+      "fetched_at": "2026-12-14T02:31:58+00:00",
+      "status": "not_found"
+    },
+    "books": {
+      "platform": "books",
+      "fetched_at": "2026-12-14T02:31:58+00:00",
+      "status": "no_rating",
+      "url": "https://www.books.com.tw/products/0011067180",
+      "via": "apify"
+    },
+    "amazon": {
+      "platform": "amazon",
+      "fetched_at": "2026-12-14T02:31:58+00:00",
+      "status": "not_found"
+    },
+    "kobo": {
+      "platform": "kobo",
+      "fetched_at": "2026-12-14T02:31:58+00:00",
+      "status": "no_rating",
+      "url": "https://www.kobo.com/tw/zh/ebook/t-6bUMS9rjCaUY_4iou2cA",
+      "via": "apify"
+    }
+  }
+}

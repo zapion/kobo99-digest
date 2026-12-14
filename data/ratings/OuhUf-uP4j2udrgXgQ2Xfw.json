@@ -1,0 +1,29 @@
+{
+  "kobo_id": "OuhUf-uP4j2udrgXgQ2Xfw",
+  "title": "全面失控的皮質醇世代",
+  "hints": {},
+  "platforms": {
+    "goodreads": {
+      "platform": "goodreads",
+      "fetched_at": "2026-12-14T02:31:58+00:00",
+      "status": "not_found"
+    },
+    "books": {
+      "platform": "books",
+      "fetched_at": "2026-12-14T02:31:58+00:00",
+      "status": "not_found"
+    },
+    "amazon": {
+      "platform": "amazon",
+      "fetched_at": "2026-12-14T02:31:58+00:00",
+      "status": "not_found"
+    },
+    "kobo": {
+      "platform": "kobo",
+      "fetched_at": "2026-12-14T02:31:58+00:00",
+      "status": "no_rating",
+      "url": "https://www.kobo.com/tw/zh/ebook/OuhUf-uP4j2udrgXgQ2Xfw",
+      "via": "apify"
+    }
+  }
+}

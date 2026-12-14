@@ -1,0 +1,41 @@
+{
+  "kobo_id": "x40qNSxacTemFw4_gLQLHA",
+  "title": "誰買下了你的未來？",
+  "hints": {
+    "original_title": "Who Owns the Future?",
+    "original_author": "Jaron Lanier"
+  },
+  "platforms": {
+    "goodreads": {
+      "platform": "goodreads",
+      "fetched_at": "2026-12-14T02:31:58+00:00",
+      "status": "ok",
+      "url": "https://www.goodreads.com/book/show/15802693-who-owns-the-future",
+      "matched_title": "Who Owns the Future?",
+      "score": 3.77,
+      "count": 3685
+    },
+    "books": {
+      "platform": "books",
+      "fetched_at": "2026-12-14T02:31:58+00:00",
+      "status": "not_found"
+    },
+    "amazon": {
+      "platform": "amazon",
+      "fetched_at": "2026-12-14T02:31:58+00:00",
+      "status": "ok",
+      "url": "https://www.amazon.com/dp/1451654960",
+      "matched_title": "Who Owns the Future?",
+      "score": 4.3,
+      "count": 618,
+      "via": "apify"
+    },
+    "kobo": {
+      "platform": "kobo",
+      "fetched_at": "2026-12-14T02:31:58+00:00",
+      "status": "no_rating",
+      "url": "https://www.kobo.com/tw/zh/ebook/x40qNSxacTemFw4_gLQLHA",
+      "via": "apify"
+    }
+  }
+}

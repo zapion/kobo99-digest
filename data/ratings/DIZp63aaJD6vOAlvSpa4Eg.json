@@ -1,0 +1,37 @@
+{
+  "kobo_id": "DIZp63aaJD6vOAlvSpa4Eg",
+  "title": "神經可塑性的專注力練習",
+  "hints": {
+    "original_title": "Relentless Solution Focus: Train Your Mind to Conquer Stress, Pressure, and Underperformance",
+    "original_author": "Jason Selk, Ellen Reed"
+  },
+  "platforms": {
+    "goodreads": {
+      "platform": "goodreads",
+      "fetched_at": "2026-12-14T02:31:58+00:00",
+      "status": "not_found"
+    },
+    "books": {
+      "platform": "books",
+      "fetched_at": "2026-12-14T02:31:58+00:00",
+      "status": "ok",
+      "url": "https://www.books.com.tw/products/0011053054",
+      "matched_title": "神經可塑性的專注力練習：世界大賽冠軍球隊都這樣練，180秒終止內耗，改變大腦思考慣性，提升抗壓穩定性，找回真正享受生活的能力",
+      "score": 4.5,
+      "count": 3,
+      "via": "apify"
+    },
+    "amazon": {
+      "platform": "amazon",
+      "fetched_at": "2026-12-14T02:31:58+00:00",
+      "status": "not_found"
+    },
+    "kobo": {
+      "platform": "kobo",
+      "fetched_at": "2026-12-14T02:31:58+00:00",
+      "status": "no_rating",
+      "url": "https://www.kobo.com/tw/zh/ebook/DIZp63aaJD6vOAlvSpa4Eg",
+      "via": "apify"
+    }
+  }
+}

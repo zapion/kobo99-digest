@@ -8,13 +8,27 @@
   "platforms": {
     "goodreads": {
       "platform": "goodreads",
-      "fetched_at": "2026-11-30T02:31:58+00:00",
-      "status": "not_found"
+      "fetched_at": "2026-12-14T02:31:58+00:00",
+      "status": "ok",
+      "url": "https://www.goodreads.com/book/show/199531692",
+      "matched_title": "Job Moves: 9 Steps for Making Progress in Your Career – A USA Today Bestselling Framework for Career Growth and Fulfillment",
+      "score": 3.79,
+      "count": 199
     },
     "books": {
       "platform": "books",
-      "fetched_at": "2026-11-30T02:31:58+00:00",
-      "status": "not_found"
+      "fetched_at": "2026-12-14T02:31:58+00:00",
+      "status": "low_confidence",
+      "tried": [
+        {
+          "url": "https://www.books.com.tw/products/E050335117",
+          "title": "哈佛商學院新世代生涯課：我雇用了我的工作！大流動時代持續進步的職涯攻略 (電子書)",
+          "authors": [
+            "伊森•伯恩斯坦,麥可‧霍恩,鮑伯‧莫伊斯塔"
+          ],
+          "confidence": 0.0
+        }
+      ]
     },
     "amazon": {
       "platform": "amazon",
@@ -28,7 +42,7 @@
     },
     "kobo": {
       "platform": "kobo",
-      "fetched_at": "2026-11-30T02:31:58+00:00",
+      "fetched_at": "2026-12-14T02:31:58+00:00",
       "status": "no_rating",
       "url": "https://www.kobo.com/tw/zh/ebook/iKd4mlv5_DSZZeqJfxYpoA",
       "via": "apify"

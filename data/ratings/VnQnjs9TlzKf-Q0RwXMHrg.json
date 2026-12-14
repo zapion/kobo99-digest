@@ -1,0 +1,37 @@
+{
+  "kobo_id": "VnQnjs9TlzKf-Q0RwXMHrg",
+  "title": "死了，就能好好休息了",
+  "hints": {
+    "original_title": "死んだら永遠に休めます",
+    "original_author": "遠坂八重"
+  },
+  "platforms": {
+    "goodreads": {
+      "platform": "goodreads",
+      "fetched_at": "2026-12-14T02:31:58+00:00",
+      "status": "not_found"
+    },
+    "books": {
+      "platform": "books",
+      "fetched_at": "2026-12-14T02:31:58+00:00",
+      "status": "ok",
+      "url": "https://www.books.com.tw/products/0011066033",
+      "matched_title": "死了，就能好好休息了【70位書店員絕讚，超極限社畜推理小說】",
+      "score": 4.5,
+      "count": 6,
+      "via": "apify"
+    },
+    "amazon": {
+      "platform": "amazon",
+      "fetched_at": "2026-12-14T02:31:58+00:00",
+      "status": "not_found"
+    },
+    "kobo": {
+      "platform": "kobo",
+      "fetched_at": "2026-12-14T02:31:58+00:00",
+      "status": "no_rating",
+      "url": "https://www.kobo.com/tw/zh/ebook/VnQnjs9TlzKf-Q0RwXMHrg",
+      "via": "apify"
+    }
+  }
+}

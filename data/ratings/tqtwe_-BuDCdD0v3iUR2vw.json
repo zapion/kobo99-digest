@@ -1,0 +1,31 @@
+{
+  "kobo_id": "tqtwe_-BuDCdD0v3iUR2vw",
+  "title": "寂寞的時候，就用心煮一碗白飯吧",
+  "hints": {
+    "original_author": "최강록"
+  },
+  "platforms": {
+    "goodreads": {
+      "platform": "goodreads",
+      "fetched_at": "2026-12-14T02:31:58+00:00",
+      "status": "not_found"
+    },
+    "books": {
+      "platform": "books",
+      "fetched_at": "2026-12-14T02:31:58+00:00",
+      "status": "not_found"
+    },
+    "amazon": {
+      "platform": "amazon",
+      "fetched_at": "2026-12-14T02:31:58+00:00",
+      "status": "not_found"
+    },
+    "kobo": {
+      "platform": "kobo",
+      "fetched_at": "2026-12-14T02:31:58+00:00",
+      "status": "no_rating",
+      "url": "https://www.kobo.com/tw/zh/ebook/tqtwe_-BuDCdD0v3iUR2vw",
+      "via": "apify"
+    }
+  }
+}

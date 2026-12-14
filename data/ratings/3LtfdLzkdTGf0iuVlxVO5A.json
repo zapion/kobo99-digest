@@ -1,0 +1,46 @@
+{
+  "kobo_id": "3LtfdLzkdTGf0iuVlxVO5A",
+  "title": "屍體不會說謊",
+  "hints": {
+    "original_title": "死体は語る",
+    "original_author": "上野正彦"
+  },
+  "platforms": {
+    "goodreads": {
+      "platform": "goodreads",
+      "fetched_at": "2026-12-14T02:31:58+00:00",
+      "status": "ok",
+      "url": "https://www.goodreads.com/book/show/9027447",
+      "matched_title": "死体は語る",
+      "score": 3.76,
+      "count": 29
+    },
+    "books": {
+      "platform": "books",
+      "fetched_at": "2026-12-14T02:31:58+00:00",
+      "status": "not_found"
+    },
+    "amazon": {
+      "platform": "amazon",
+      "fetched_at": "2026-12-14T02:31:58+00:00",
+      "status": "low_confidence",
+      "tried": [
+        {
+          "url": "https://www.amazon.co.jp/dp/4488070809",
+          "title": "死体は嘘をつかない (全米トップ検死医が語る死と真実) (創元ライブラリ)",
+          "authors": [
+            "ヴィンセント・ディ・マイオ"
+          ],
+          "confidence": 0.25
+        }
+      ]
+    },
+    "kobo": {
+      "platform": "kobo",
+      "fetched_at": "2026-12-14T02:31:58+00:00",
+      "status": "no_rating",
+      "url": "https://www.kobo.com/tw/zh/ebook/3LtfdLzkdTGf0iuVlxVO5A",
+      "via": "apify"
+    }
+  }
+}

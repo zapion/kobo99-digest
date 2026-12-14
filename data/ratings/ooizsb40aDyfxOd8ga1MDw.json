@@ -8,18 +8,37 @@
   "platforms": {
     "goodreads": {
       "platform": "goodreads",
-      "fetched_at": "2026-11-30T02:31:58+00:00",
-      "status": "not_found"
+      "fetched_at": "2026-12-14T02:31:58+00:00",
+      "status": "ok",
+      "url": "https://www.goodreads.com/book/show/217182457",
+      "matched_title": "Shatterproof: How to Thrive in a World of Constant Chaos (And Why Resilience Alone Isn’t Enough)",
+      "score": 3.9,
+      "count": 368
     },
     "books": {
       "platform": "books",
-      "fetched_at": "2026-11-30T02:31:58+00:00",
-      "status": "not_found"
+      "fetched_at": "2026-12-14T02:31:58+00:00",
+      "status": "low_confidence",
+      "tried": [
+        {
+          "url": "https://www.books.com.tw/products/E050366360",
+          "title": "超韌性：重新定義面對逆境的能力 (電子書)",
+          "authors": [
+            "塔莎‧歐里希"
+          ],
+          "confidence": 0.0
+        }
+      ]
     },
     "amazon": {
       "platform": "amazon",
-      "fetched_at": "2026-11-30T02:31:58+00:00",
-      "status": "not_found"
+      "fetched_at": "2026-12-14T02:31:58+00:00",
+      "status": "ok",
+      "url": "https://www.amazon.com/dp/B0DC67WTMK",
+      "matched_title": "Shatterproof: How to Thrive in a World of Constant Chaos (And Why Resilience Alone Isn't Enough)",
+      "score": 4.7,
+      "count": 120,
+      "via": "apify"
     },
     "kobo": {
       "platform": "kobo",

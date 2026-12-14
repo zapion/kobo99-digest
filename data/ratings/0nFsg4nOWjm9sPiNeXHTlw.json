@@ -8,8 +8,18 @@
   "platforms": {
     "goodreads": {
       "platform": "goodreads",
-      "fetched_at": "2026-11-30T02:31:58+00:00",
-      "status": "not_found"
+      "fetched_at": "2026-12-14T02:31:58+00:00",
+      "status": "low_confidence",
+      "tried": [
+        {
+          "url": "https://www.goodreads.com/book/show/242876053-the-manipulated-human",
+          "title": "The Manipulated Human 조종당하는 인간",
+          "authors": [
+            "Seok Jae Kim"
+          ],
+          "confidence": 0.0
+        }
+      ]
     },
     "books": {
       "platform": "books",
@@ -23,7 +33,7 @@
     },
     "amazon": {
       "platform": "amazon",
-      "fetched_at": "2026-11-30T02:31:58+00:00",
+      "fetched_at": "2026-12-14T02:31:58+00:00",
       "status": "not_found"
     },
     "kobo": {

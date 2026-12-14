@@ -2,24 +2,18 @@
   "kobo_id": "lHg2-Qb2XjGATrO91v9yCg",
   "title": "如何在黑暗房間找一隻黑貓",
   "hints": {
-    "original_title": "How to Find a Black Cat in a Dark Room",
-    "original_author": "Jacob Burak"
+    "original_title": "איך מוצאים חתול שחור בחדר חשוך",
+    "original_author": "יעקב בורק"
   },
   "platforms": {
     "goodreads": {
       "platform": "goodreads",
-      "fetched_at": "2026-11-30T02:31:58+00:00",
-      "status": "low_confidence",
-      "tried": [
-        {
-          "url": "https://www.goodreads.com/book/show/36426666-how-to-find-a-black-cat-in-a-dark-room",
-          "title": "How to Find a Black Cat in a Dark Room: The Psychology of Intuition, Influence, Decision Making and Trust",
-          "authors": [
-            "Jacob Burak"
-          ],
-          "confidence": 0.6
-        }
-      ]
+      "fetched_at": "2026-12-14T02:31:58+00:00",
+      "status": "ok",
+      "url": "https://www.goodreads.com/book/show/20504658",
+      "matched_title": "איך מוצאים חתול שחור בחדר חשוך",
+      "score": 3.61,
+      "count": 76
     },
     "books": {
       "platform": "books",

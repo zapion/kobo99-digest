@@ -1,0 +1,33 @@
+{
+  "kobo_id": "-Q6X6tgsvTqRPLBbPCUi2Q",
+  "title": "黑手黨",
+  "hints": {
+    "original_author": "Paolo Pezzino"
+  },
+  "platforms": {
+    "goodreads": {
+      "platform": "goodreads",
+      "fetched_at": "2026-12-14T02:31:58+00:00",
+      "status": "not_found"
+    },
+    "books": {
+      "platform": "books",
+      "fetched_at": "2026-12-14T02:31:58+00:00",
+      "status": "no_rating",
+      "url": "https://www.books.com.tw/products/0010406800",
+      "via": "apify"
+    },
+    "amazon": {
+      "platform": "amazon",
+      "fetched_at": "2026-12-14T02:31:58+00:00",
+      "status": "not_found"
+    },
+    "kobo": {
+      "platform": "kobo",
+      "fetched_at": "2026-12-14T02:31:58+00:00",
+      "status": "no_rating",
+      "url": "https://www.kobo.com/tw/zh/ebook/-Q6X6tgsvTqRPLBbPCUi2Q",
+      "via": "apify"
+    }
+  }
+}
