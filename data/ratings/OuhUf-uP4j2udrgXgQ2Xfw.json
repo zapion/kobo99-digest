@@ -25,5 +25,20 @@
       "url": "https://www.kobo.com/tw/zh/ebook/OuhUf-uP4j2udrgXgQ2Xfw",
       "via": "apify"
     }
+  },
+  "kobo99": {
+    "fetched_at": "2026-12-15T23:57:31+00:00",
+    "ratings": {
+      "books": {
+        "score": 1.5,
+        "count": 1,
+        "url": "https://www.books.com.tw/products/E050362548"
+      },
+      "readmoo": {
+        "score": 5.0,
+        "count": 1,
+        "url": "https://kobo99.com/"
+      }
+    }
   }
 }

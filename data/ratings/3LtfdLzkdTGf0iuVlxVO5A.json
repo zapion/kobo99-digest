@@ -42,5 +42,20 @@
       "url": "https://www.kobo.com/tw/zh/ebook/3LtfdLzkdTGf0iuVlxVO5A",
       "via": "apify"
     }
+  },
+  "kobo99": {
+    "fetched_at": "2026-12-15T23:57:31+00:00",
+    "ratings": {
+      "books": {
+        "score": 5.0,
+        "count": 2,
+        "url": "https://www.books.com.tw/products/E050363481"
+      },
+      "readmoo": {
+        "score": 5.0,
+        "count": 2,
+        "url": "https://kobo99.com/"
+      }
+    }
   }
 }

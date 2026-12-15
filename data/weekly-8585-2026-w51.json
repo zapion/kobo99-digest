@@ -18,6 +18,14 @@
       "rank": 1,
       "ratings": [
         {
+          "platform": "books",
+          "name": "博客來",
+          "score": 5.0,
+          "count": 1,
+          "url": "https://www.books.com.tw/products/E050359229",
+          "source": "kobo99"
+        },
+        {
           "platform": "goodreads",
           "name": "Goodreads",
           "score": 3.77,
@@ -51,6 +59,30 @@
           "count": 3,
           "url": "https://www.books.com.tw/products/0011053054",
           "source": "page"
+        },
+        {
+          "platform": "readmoo",
+          "name": "讀墨",
+          "score": 4.3,
+          "count": 6,
+          "url": "https://kobo99.com/",
+          "source": "kobo99"
+        },
+        {
+          "platform": "goodreads",
+          "name": "Goodreads",
+          "score": 4.2,
+          "count": 297,
+          "url": "https://www.goodreads.com/book/show/54083654",
+          "source": "kobo99"
+        },
+        {
+          "platform": "amazon",
+          "name": "Amazon",
+          "score": 4.8,
+          "count": 218,
+          "url": "https://www.amazon.com/dp/B08DL7H4QZ",
+          "source": "kobo99"
         }
       ]
     },
@@ -70,6 +102,30 @@
           "count": 3,
           "url": "https://www.books.com.tw/products/0011058307",
           "source": "page"
+        },
+        {
+          "platform": "readmoo",
+          "name": "讀墨",
+          "score": 4.4,
+          "count": 7,
+          "url": "https://kobo99.com/",
+          "source": "kobo99"
+        },
+        {
+          "platform": "goodreads",
+          "name": "Goodreads",
+          "score": 3.67,
+          "count": 682,
+          "url": "https://www.goodreads.com/book/show/213263145",
+          "source": "kobo99"
+        },
+        {
+          "platform": "amazon",
+          "name": "Amazon",
+          "score": 4.2,
+          "count": 170,
+          "url": "https://www.amazon.com/dp/B0CW1HS623",
+          "source": "kobo99"
         }
       ]
     },
@@ -82,6 +138,22 @@
       "sale_price": 260,
       "rank": 4,
       "ratings": [
+        {
+          "platform": "books",
+          "name": "博客來",
+          "score": 5.0,
+          "count": 2,
+          "url": "https://www.books.com.tw/products/E050363481",
+          "source": "kobo99"
+        },
+        {
+          "platform": "readmoo",
+          "name": "讀墨",
+          "score": 5.0,
+          "count": 2,
+          "url": "https://kobo99.com/",
+          "source": "kobo99"
+        },
         {
           "platform": "goodreads",
           "name": "Goodreads",
@@ -110,6 +182,22 @@
           "source": "page"
         },
         {
+          "platform": "readmoo",
+          "name": "讀墨",
+          "score": 4.3,
+          "count": 3,
+          "url": "https://kobo99.com/",
+          "source": "kobo99"
+        },
+        {
+          "platform": "goodreads",
+          "name": "Goodreads",
+          "score": 3.97,
+          "count": 93,
+          "url": "https://www.goodreads.com/book/show/224004285",
+          "source": "kobo99"
+        },
+        {
           "platform": "amazon",
           "name": "Amazon",
           "score": 4.4,
@@ -127,7 +215,24 @@
       "list_price": 268,
       "sale_price": 228,
       "rank": 6,
-      "ratings": []
+      "ratings": [
+        {
+          "platform": "books",
+          "name": "博客來",
+          "score": 1.5,
+          "count": 1,
+          "url": "https://www.books.com.tw/products/E050362548",
+          "source": "kobo99"
+        },
+        {
+          "platform": "readmoo",
+          "name": "讀墨",
+          "score": 5.0,
+          "count": 1,
+          "url": "https://kobo99.com/",
+          "source": "kobo99"
+        }
+      ]
     },
     {
       "title": "黑手黨",
@@ -137,7 +242,40 @@
       "list_price": 405,
       "sale_price": 344,
       "rank": 7,
-      "ratings": []
+      "ratings": [
+        {
+          "platform": "books",
+          "name": "博客來",
+          "score": 4.5,
+          "count": 4,
+          "url": "https://www.books.com.tw/products/E050356669",
+          "source": "kobo99"
+        },
+        {
+          "platform": "readmoo",
+          "name": "讀墨",
+          "score": 4.5,
+          "count": 4,
+          "url": "https://kobo99.com/",
+          "source": "kobo99"
+        },
+        {
+          "platform": "goodreads",
+          "name": "Goodreads",
+          "score": 3.38,
+          "count": 212,
+          "url": "https://www.goodreads.com/book/show/221204482",
+          "source": "kobo99"
+        },
+        {
+          "platform": "amazon",
+          "name": "Amazon",
+          "score": 3.1,
+          "count": 40,
+          "url": "https://www.amazon.com/dp/B0FCG63J2Q",
+          "source": "kobo99"
+        }
+      ]
     },
     {
       "title": "地下之國",
@@ -147,7 +285,24 @@
       "list_price": 524,
       "sale_price": 445,
       "rank": 8,
-      "ratings": []
+      "ratings": [
+        {
+          "platform": "goodreads",
+          "name": "Goodreads",
+          "score": 4.04,
+          "count": 27,
+          "url": "https://www.goodreads.com/book/show/61403398",
+          "source": "kobo99"
+        },
+        {
+          "platform": "amazon",
+          "name": "Amazon",
+          "score": 4.8,
+          "count": 14,
+          "url": "https://www.amazon.com/dp/B0CJYRG8T5",
+          "source": "kobo99"
+        }
+      ]
     },
     {
       "title": "死了，就能好好休息了",
@@ -159,12 +314,44 @@
       "rank": 9,
       "ratings": [
         {
+          "platform": "kobo",
+          "name": "Kobo",
+          "score": 3.0,
+          "count": 1,
+          "url": "https://www.kobo.com/tw/zh/ebook/VnQnjs9TlzKf-Q0RwXMHrg",
+          "source": "kobo99"
+        },
+        {
           "platform": "books",
           "name": "博客來",
           "score": 4.5,
           "count": 6,
           "url": "https://www.books.com.tw/products/0011066033",
           "source": "page"
+        },
+        {
+          "platform": "readmoo",
+          "name": "讀墨",
+          "score": 4.2,
+          "count": 57,
+          "url": "https://kobo99.com/",
+          "source": "kobo99"
+        },
+        {
+          "platform": "goodreads",
+          "name": "Goodreads",
+          "score": 2.97,
+          "count": 34,
+          "url": "https://www.goodreads.com/book/show/246994749",
+          "source": "kobo99"
+        },
+        {
+          "platform": "amazon",
+          "name": "Amazon",
+          "score": 4.3,
+          "count": 267,
+          "url": "https://www.amazon.com/dp/B0GF1KTJPR",
+          "source": "kobo99"
         }
       ]
     },
@@ -176,7 +363,24 @@
       "list_price": 242,
       "sale_price": 206,
       "rank": 10,
-      "ratings": []
+      "ratings": [
+        {
+          "platform": "books",
+          "name": "博客來",
+          "score": 5.0,
+          "count": 4,
+          "url": "https://www.books.com.tw/products/E050364367",
+          "source": "kobo99"
+        },
+        {
+          "platform": "goodreads",
+          "name": "Goodreads",
+          "score": 3.9,
+          "count": 5,
+          "url": "https://www.goodreads.com/book/show/221532715",
+          "source": "kobo99"
+        }
+      ]
     }
   ]
 }

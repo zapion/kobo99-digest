@@ -38,5 +38,30 @@
       "url": "https://www.kobo.com/tw/zh/ebook/a_lf55Xh5Ty9XBO1x8SnAA",
       "via": "apify"
     }
+  },
+  "kobo99": {
+    "fetched_at": "2026-12-15T23:57:31+00:00",
+    "ratings": {
+      "books": {
+        "score": 4.5,
+        "count": 3,
+        "url": "https://www.books.com.tw/products/E050362841"
+      },
+      "readmoo": {
+        "score": 4.3,
+        "count": 3,
+        "url": "https://kobo99.com/"
+      },
+      "goodreads": {
+        "score": 3.97,
+        "count": 93,
+        "url": "https://www.goodreads.com/book/show/224004285"
+      },
+      "amazon": {
+        "score": 4.4,
+        "count": 54,
+        "url": "https://www.amazon.com/dp/B0DV6L7T3M"
+      }
+    }
   }
 }
