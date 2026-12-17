@@ -1,0 +1,77 @@
+{
+  "kobo_id": "81pIxPKawTSIHpfjE3re7Q",
+  "title": "回到地球",
+  "hints": {
+    "original_title": "Back to Earth: What Life in Space Taught Me About Our Home Planet―And Our Mission to Protect It",
+    "original_author": "Nicole Stott"
+  },
+  "platforms": {
+    "goodreads": {
+      "platform": "goodreads",
+      "fetched_at": "2026-12-17T02:22:03+00:00",
+      "status": "low_confidence",
+      "tried": [
+        {
+          "url": "https://www.goodreads.com/book/show/57007982",
+          "title": "Back to Earth: What Life in Space Taught Me About Our Home Planet―And Our Mission to Protect It",
+          "authors": [
+            "Nicole Stott"
+          ],
+          "confidence": 0.0
+        }
+      ]
+    },
+    "books": {
+      "platform": "books",
+      "fetched_at": "2026-12-17T02:22:03+00:00",
+      "status": "ok",
+      "url": "https://www.books.com.tw/products/0010943958",
+      "matched_title": "回到地球",
+      "score": 5.0,
+      "count": 1,
+      "via": "apify"
+    },
+    "amazon": {
+      "platform": "amazon",
+      "fetched_at": "2026-12-17T02:22:03+00:00",
+      "status": "ok",
+      "url": "https://www.amazon.com/dp/1541675045",
+      "matched_title": "Back to Earth: What Life in Space Taught Me About Our Home Planet―And Our Mission to Protect It",
+      "score": 4.8,
+      "count": 87,
+      "via": "apify"
+    },
+    "kobo": {
+      "platform": "kobo",
+      "fetched_at": "2026-12-17T02:22:03+00:00",
+      "status": "no_rating",
+      "url": "https://www.kobo.com/tw/zh/ebook/81pIxPKawTSIHpfjE3re7Q",
+      "via": "apify"
+    }
+  },
+  "kobo99": {
+    "fetched_at": "2026-12-17T02:22:03+00:00",
+    "ratings": {
+      "books": {
+        "score": 5.0,
+        "count": 1,
+        "url": "https://www.books.com.tw/products/E050149573"
+      },
+      "readmoo": {
+        "score": 4.0,
+        "count": 1,
+        "url": "https://kobo99.com/"
+      },
+      "goodreads": {
+        "score": 3.88,
+        "count": 231,
+        "url": "https://www.goodreads.com/book/show/57007982"
+      },
+      "amazon": {
+        "score": 4.8,
+        "count": 87,
+        "url": "https://www.amazon.com/dp/B08W511HJ8"
+      }
+    }
+  }
+}

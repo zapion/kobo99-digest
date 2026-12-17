@@ -1,0 +1,70 @@
+{
+  "kobo_id": "YIQeixe73z-y07I90iqkGg",
+  "title": "逆轉自體免疫疾病(二版)",
+  "hints": {
+    "original_title": "Beat Autoimmune: The 6 Keys to Reverse Your Condition and Reclaim Your Health",
+    "original_author": "Palmer Kippola"
+  },
+  "platforms": {
+    "goodreads": {
+      "platform": "goodreads",
+      "fetched_at": "2026-12-17T02:22:03+00:00",
+      "status": "low_confidence",
+      "tried": [
+        {
+          "url": "https://www.goodreads.com/book/show/41882502",
+          "title": "Beat Autoimmune: The 6 Keys to Reverse Your Condition and Reclaim Your Health",
+          "authors": [
+            "Palmer Kippola",
+            "Mark Hyman"
+          ],
+          "confidence": 0.0
+        }
+      ]
+    },
+    "books": {
+      "platform": "books",
+      "fetched_at": "2026-12-17T02:22:03+00:00",
+      "status": "no_rating",
+      "url": "https://www.books.com.tw/products/E050166257",
+      "via": "apify"
+    },
+    "amazon": {
+      "platform": "amazon",
+      "fetched_at": "2026-12-17T02:22:03+00:00",
+      "status": "ok",
+      "url": "https://www.amazon.com/dp/B07F5Y8XBP",
+      "matched_title": "Beat Autoimmune: The 6 Keys to Reverse Your Condition and Reclaim Your Health",
+      "score": 4.6,
+      "count": 609,
+      "via": "apify"
+    },
+    "kobo": {
+      "platform": "kobo",
+      "fetched_at": "2026-12-17T02:22:03+00:00",
+      "status": "no_rating",
+      "url": "https://www.kobo.com/tw/zh/ebook/YIQeixe73z-y07I90iqkGg",
+      "via": "apify"
+    }
+  },
+  "kobo99": {
+    "fetched_at": "2026-12-17T02:22:03+00:00",
+    "ratings": {
+      "readmoo": {
+        "score": 4.3,
+        "count": 3,
+        "url": "https://kobo99.com/"
+      },
+      "goodreads": {
+        "score": 4.01,
+        "count": 496,
+        "url": "https://www.goodreads.com/book/show/41882502"
+      },
+      "amazon": {
+        "score": 4.6,
+        "count": 609,
+        "url": "https://www.amazon.com/dp/B07F5Y8XBP"
+      }
+    }
+  }
+}

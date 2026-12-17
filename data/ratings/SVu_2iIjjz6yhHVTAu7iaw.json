@@ -8,24 +8,27 @@
   "platforms": {
     "goodreads": {
       "platform": "goodreads",
-      "fetched_at": "2026-12-03T02:21:55+00:00",
+      "fetched_at": "2026-12-17T02:22:03+00:00",
       "status": "not_found"
     },
     "books": {
       "platform": "books",
-      "fetched_at": "2026-12-03T02:21:55+00:00",
-      "status": "no_rating",
-      "url": "https://www.books.com.tw/products/E050276341",
-      "via": "apify"
+      "fetched_at": "2026-12-17T02:22:03+00:00",
+      "status": "not_found"
     },
     "amazon": {
       "platform": "amazon",
-      "fetched_at": "2026-12-03T02:21:55+00:00",
-      "status": "not_found"
+      "fetched_at": "2026-12-17T02:22:03+00:00",
+      "status": "ok",
+      "url": "https://www.amazon.co.jp/dp/4814203012",
+      "matched_title": "「動き」の天才になる!: 筋トレ・ストレッチ以前の運動センスを高める方法",
+      "score": 4.0,
+      "count": 204,
+      "via": "apify"
     },
     "kobo": {
       "platform": "kobo",
-      "fetched_at": "2026-12-03T02:21:55+00:00",
+      "fetched_at": "2026-12-17T02:22:03+00:00",
       "status": "no_rating",
       "url": "https://www.kobo.com/tw/zh/ebook/SVu_2iIjjz6yhHVTAu7iaw",
       "via": "apify"

@@ -47,7 +47,7 @@
           "score": 4.13,
           "count": 505,
           "url": "https://www.goodreads.com/book/show/54500037",
-          "source": "kobo99"
+          "source": "page"
         },
         {
           "platform": "amazon",
@@ -55,7 +55,7 @@
           "score": 4.6,
           "count": 173,
           "url": "https://www.amazon.com/dp/B08CD3V6Y2",
-          "source": "kobo99"
+          "source": "page"
         }
       ]
     },
@@ -228,8 +228,8 @@
           "name": "博客來",
           "score": 5.0,
           "count": 7,
-          "url": "https://www.books.com.tw/products/E050195173",
-          "source": "kobo99"
+          "url": "https://www.books.com.tw/products/0010976570",
+          "source": "page"
         },
         {
           "platform": "readmoo",
@@ -278,17 +278,17 @@
           "platform": "goodreads",
           "name": "Goodreads",
           "score": 4.06,
-          "count": 215,
+          "count": 214,
           "url": "https://www.goodreads.com/book/show/58557307",
-          "source": "kobo99"
+          "source": "page"
         },
         {
           "platform": "amazon",
           "name": "Amazon",
           "score": 4.4,
-          "count": 215,
+          "count": 216,
           "url": "https://www.amazon.com/dp/B0B4JGMPTJ",
-          "source": "kobo99"
+          "source": "page"
         }
       ]
     },
@@ -315,7 +315,7 @@
           "score": 4.0,
           "count": 204,
           "url": "https://www.amazon.co.jp/dp/4814203012",
-          "source": "kobo99"
+          "source": "page"
         }
       ]
     }

@@ -1,0 +1,71 @@
+{
+  "kobo_id": "SkekTo3M_ji_L-CAG0-D5g",
+  "title": "羅素的幸福哲學",
+  "hints": {
+    "original_title": "The Conquest of Happiness",
+    "original_author": "Bertrand Russell"
+  },
+  "platforms": {
+    "goodreads": {
+      "platform": "goodreads",
+      "fetched_at": "2026-12-17T02:22:03+00:00",
+      "status": "ok",
+      "url": "https://www.goodreads.com/book/show/16234597-the-conquest-of-happiness",
+      "matched_title": "The Conquest of Happiness",
+      "score": 4.02,
+      "count": 17060
+    },
+    "books": {
+      "platform": "books",
+      "fetched_at": "2026-12-17T02:22:03+00:00",
+      "status": "ok",
+      "url": "https://www.books.com.tw/products/E050265853",
+      "matched_title": "羅素的幸福哲學：從憂鬱厭世到用熱情擁抱世界 (電子書)",
+      "score": 4.0,
+      "count": 1,
+      "via": "apify"
+    },
+    "amazon": {
+      "platform": "amazon",
+      "fetched_at": "2026-12-17T02:22:03+00:00",
+      "status": "ok",
+      "url": "https://www.amazon.com/dp/B0DZ1DGMC7",
+      "matched_title": "The Conquest of Happiness: The Science of Happiness | Self-Improvement | Mindset | Personal Growth | Positive Thinking | Literature Classic",
+      "score": 4.4,
+      "count": 44,
+      "via": "apify"
+    },
+    "kobo": {
+      "platform": "kobo",
+      "fetched_at": "2026-12-17T02:22:03+00:00",
+      "status": "no_rating",
+      "url": "https://www.kobo.com/tw/zh/ebook/SkekTo3M_ji_L-CAG0-D5g",
+      "via": "apify"
+    }
+  },
+  "kobo99": {
+    "fetched_at": "2026-12-17T02:22:03+00:00",
+    "ratings": {
+      "books": {
+        "score": 4.0,
+        "count": 1,
+        "url": "https://www.books.com.tw/products/E050265853"
+      },
+      "readmoo": {
+        "score": 4.5,
+        "count": 2,
+        "url": "https://kobo99.com/"
+      },
+      "goodreads": {
+        "score": 4.02,
+        "count": 17060,
+        "url": "https://www.goodreads.com/book/show/136969109"
+      },
+      "amazon": {
+        "score": 4.4,
+        "count": 44,
+        "url": "https://www.amazon.com/dp/B0DZ1DGMC7"
+      }
+    }
+  }
+}

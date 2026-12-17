@@ -1,0 +1,60 @@
+{
+  "kobo_id": "FPz5_URa-zO6KZubBgjodw",
+  "title": "扪虱记",
+  "hints": {
+    "original_title": "扪虱记",
+    "original_author": "李仰勇"
+  },
+  "platforms": {
+    "goodreads": {
+      "platform": "goodreads",
+      "fetched_at": "2026-12-17T02:22:03+00:00",
+      "status": "not_found"
+    },
+    "books": {
+      "platform": "books",
+      "fetched_at": "2026-12-17T02:22:03+00:00",
+      "status": "low_confidence",
+      "tried": [
+        {
+          "url": "https://www.books.com.tw/products/CN11821605",
+          "title": "捫虱記",
+          "authors": [
+            "李仰勇"
+          ],
+          "confidence": 0.8
+        }
+      ]
+    },
+    "amazon": {
+      "platform": "amazon",
+      "fetched_at": "2026-12-17T02:22:03+00:00",
+      "status": "low_confidence",
+      "tried": [
+        {
+          "url": "https://www.amazon.com/dp/7507555674",
+          "title": "扪虱记",
+          "authors": [
+            "LI YANG YONG"
+          ],
+          "confidence": 0.8
+        },
+        {
+          "url": "https://www.amazon.com/dp/B0BXDF55MZ",
+          "title": "扪虱记",
+          "authors": [
+            "仰勇著 李"
+          ],
+          "confidence": 0.7
+        }
+      ]
+    },
+    "kobo": {
+      "platform": "kobo",
+      "fetched_at": "2026-12-17T02:22:03+00:00",
+      "status": "no_rating",
+      "url": "https://www.kobo.com/tw/zh/ebook/FPz5_URa-zO6KZubBgjodw",
+      "via": "apify"
+    }
+  }
+}

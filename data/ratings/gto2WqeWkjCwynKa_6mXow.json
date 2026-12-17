@@ -1,0 +1,44 @@
+{
+  "kobo_id": "gto2WqeWkjCwynKa_6mXow",
+  "title": "六極物理",
+  "hints": {
+    "original_title": "六極物理",
+    "original_author": "嚴伯鈞"
+  },
+  "platforms": {
+    "goodreads": {
+      "platform": "goodreads",
+      "fetched_at": "2026-12-17T02:22:03+00:00",
+      "status": "not_found"
+    },
+    "books": {
+      "platform": "books",
+      "fetched_at": "2026-12-17T02:22:03+00:00",
+      "status": "no_rating",
+      "url": "https://www.books.com.tw/products/0010904903",
+      "via": "apify"
+    },
+    "amazon": {
+      "platform": "amazon",
+      "fetched_at": "2026-12-17T02:22:03+00:00",
+      "status": "not_found"
+    },
+    "kobo": {
+      "platform": "kobo",
+      "fetched_at": "2026-12-17T02:22:03+00:00",
+      "status": "no_rating",
+      "url": "https://www.kobo.com/tw/zh/ebook/gto2WqeWkjCwynKa_6mXow",
+      "via": "apify"
+    }
+  },
+  "kobo99": {
+    "fetched_at": "2026-12-17T02:22:03+00:00",
+    "ratings": {
+      "readmoo": {
+        "score": 5.0,
+        "count": 1,
+        "url": "https://kobo99.com/"
+      }
+    }
+  }
+}

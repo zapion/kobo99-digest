@@ -8,12 +8,12 @@
   "platforms": {
     "goodreads": {
       "platform": "goodreads",
-      "fetched_at": "2026-12-03T02:21:55+00:00",
+      "fetched_at": "2026-12-17T02:22:03+00:00",
       "status": "not_found"
     },
     "books": {
       "platform": "books",
-      "fetched_at": "2026-12-03T02:21:55+00:00",
+      "fetched_at": "2026-12-17T02:22:03+00:00",
       "status": "low_confidence",
       "tried": [
         {
@@ -22,13 +22,13 @@
           "authors": [
             "冀托"
           ],
-          "confidence": 0.8
+          "confidence": 0.7
         }
       ]
     },
     "amazon": {
       "platform": "amazon",
-      "fetched_at": "2026-12-03T02:21:55+00:00",
+      "fetched_at": "2026-12-17T02:22:03+00:00",
       "status": "not_found"
     },
     "kobo": {

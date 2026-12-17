@@ -8,20 +8,29 @@
   "platforms": {
     "goodreads": {
       "platform": "goodreads",
-      "fetched_at": "2026-12-03T02:21:55+00:00",
-      "status": "not_found"
+      "fetched_at": "2026-12-17T02:22:03+00:00",
+      "status": "ok",
+      "url": "https://www.goodreads.com/book/show/58557307",
+      "matched_title": "Dangerous Minds: A Forensic Psychiatrist's Quest to Understand Violence",
+      "score": 4.06,
+      "count": 214
     },
     "books": {
       "platform": "books",
-      "fetched_at": "2026-12-03T02:21:55+00:00",
+      "fetched_at": "2026-12-17T02:22:03+00:00",
       "status": "no_rating",
       "url": "https://www.books.com.tw/products/E050212845",
       "via": "apify"
     },
     "amazon": {
       "platform": "amazon",
-      "fetched_at": "2026-12-03T02:21:55+00:00",
-      "status": "not_found"
+      "fetched_at": "2026-12-17T02:22:03+00:00",
+      "status": "ok",
+      "url": "https://www.amazon.com/dp/B0B4JGMPTJ",
+      "matched_title": "Dangerous Minds: A Forensic Psychiatrist's Quest to Understand Violence",
+      "score": 4.4,
+      "count": 216,
+      "via": "apify"
     },
     "kobo": {
       "platform": "kobo",

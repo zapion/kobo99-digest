@@ -8,8 +8,12 @@
   "platforms": {
     "goodreads": {
       "platform": "goodreads",
-      "fetched_at": "2026-12-03T02:21:55+00:00",
-      "status": "not_found"
+      "fetched_at": "2026-12-17T02:22:03+00:00",
+      "status": "ok",
+      "url": "https://www.goodreads.com/book/show/54500037",
+      "matched_title": "Why Startups Fail: A New Roadmap for Entrepreneurial Success",
+      "score": 4.13,
+      "count": 505
     },
     "books": {
       "platform": "books",
@@ -23,12 +27,17 @@
     },
     "amazon": {
       "platform": "amazon",
-      "fetched_at": "2026-12-03T02:21:55+00:00",
-      "status": "not_found"
+      "fetched_at": "2026-12-17T02:22:03+00:00",
+      "status": "ok",
+      "url": "https://www.amazon.com/dp/B08CD3V6Y2",
+      "matched_title": "Why Startups Fail: A New Roadmap for Entrepreneurial Success",
+      "score": 4.6,
+      "count": 173,
+      "via": "apify"
     },
     "kobo": {
       "platform": "kobo",
-      "fetched_at": "2026-12-03T02:21:55+00:00",
+      "fetched_at": "2026-12-17T02:22:03+00:00",
       "status": "no_rating",
       "url": "https://www.kobo.com/tw/zh/ebook/a7gZjaFS-TK6b6Ktw9Q-FA",
       "via": "apify"

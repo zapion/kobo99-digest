@@ -1,0 +1,82 @@
+{
+  "kobo_id": "Icvs8i8l9j-IUafTc4Eo4w",
+  "title": "全人療癒",
+  "hints": {
+    "original_title": "How to Do The Work: Recognize Your Patterns, Heal From Your Past, and Create Your Self",
+    "original_author": "Nicole LePera"
+  },
+  "platforms": {
+    "goodreads": {
+      "platform": "goodreads",
+      "fetched_at": "2026-12-17T02:22:03+00:00",
+      "status": "low_confidence",
+      "tried": [
+        {
+          "url": "https://www.goodreads.com/book/show/50997029",
+          "title": "How to Do the Work: Recognize Your Patterns, Heal from Your Past, and Create Your Self",
+          "authors": [
+            "Nicole LePera"
+          ],
+          "confidence": 0.0
+        }
+      ]
+    },
+    "books": {
+      "platform": "books",
+      "fetched_at": "2026-12-17T02:22:03+00:00",
+      "status": "ok",
+      "url": "https://www.books.com.tw/products/E050099128",
+      "matched_title": "全人療癒：你就是自己最棒的治療師，400萬人見證的每日自我修復療程（附未來自我日誌實作導引） (電子書)",
+      "score": 4.0,
+      "count": 1,
+      "via": "apify"
+    },
+    "amazon": {
+      "platform": "amazon",
+      "fetched_at": "2026-12-17T02:22:03+00:00",
+      "status": "ok",
+      "url": "https://www.amazon.com/dp/B089SZ9JKW",
+      "matched_title": "How to Do the Work: Recognize Your Patterns, Heal from Your Past, and Create Your Self — A Guide to Self-Healing",
+      "score": 4.8,
+      "count": 16596,
+      "via": "apify"
+    },
+    "kobo": {
+      "platform": "kobo",
+      "fetched_at": "2026-12-17T02:22:03+00:00",
+      "status": "no_rating",
+      "url": "https://www.kobo.com/tw/zh/ebook/Icvs8i8l9j-IUafTc4Eo4w",
+      "via": "apify"
+    }
+  },
+  "kobo99": {
+    "fetched_at": "2026-12-17T02:22:03+00:00",
+    "ratings": {
+      "kobo": {
+        "score": 5.0,
+        "count": 3,
+        "url": "https://www.kobo.com/tw/zh/ebook/Icvs8i8l9j-IUafTc4Eo4w"
+      },
+      "books": {
+        "score": 4.0,
+        "count": 1,
+        "url": "https://www.books.com.tw/products/E050099128"
+      },
+      "readmoo": {
+        "score": 5.0,
+        "count": 16,
+        "url": "https://kobo99.com/"
+      },
+      "goodreads": {
+        "score": 4.11,
+        "count": 36831,
+        "url": "https://www.goodreads.com/book/show/50997029"
+      },
+      "amazon": {
+        "score": 4.8,
+        "count": 16596,
+        "url": "https://www.amazon.com/dp/B089SZ9JKW"
+      }
+    }
+  }
+}

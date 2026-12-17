@@ -1,0 +1,315 @@
+{
+  "slug": "weekly-dd99-2026-w51",
+  "kind": "dd99",
+  "label": "一週99書單",
+  "url": "https://www.kobo.com/zh/blog/weekly-dd99-2026-w51",
+  "title": "【今日 99】急著解釋卻總淪為爭吵？要讓人打從心裡認同你，就從《好問》開始！限時99元，購書去",
+  "period_start": "2026-12-17",
+  "period_end": "2026-12-23",
+  "promo_code": null,
+  "books": [
+    {
+      "title": "好問：化異見為助力的關鍵說服力",
+      "description": "",
+      "kobo_url": "https://www.kobo.com/tw/zh/ebook/TBM13eFNmjGvyT7Dcmnorg",
+      "cover_url": "https://cdn.kobo.com/book-images/62514903-f062-451b-b5ba-e8e33f3e69f1/300/300/False/TBM13eFNmjGvyT7Dcmnorg.jpg",
+      "list_price": 315,
+      "sale_price": 99,
+      "sale_date": "2026-12-17",
+      "ratings": [
+        {
+          "platform": "kobo",
+          "name": "Kobo",
+          "score": 4.4,
+          "count": 19,
+          "url": "https://www.kobo.com/tw/zh/ebook/TBM13eFNmjGvyT7Dcmnorg",
+          "source": "kobo99"
+        },
+        {
+          "platform": "books",
+          "name": "博客來",
+          "score": 4.5,
+          "count": 3,
+          "url": "https://www.books.com.tw/products/E050092368",
+          "source": "page"
+        },
+        {
+          "platform": "readmoo",
+          "name": "讀墨",
+          "score": 4.3,
+          "count": 11,
+          "url": "https://kobo99.com/",
+          "source": "kobo99"
+        },
+        {
+          "platform": "goodreads",
+          "name": "Goodreads",
+          "score": 4.17,
+          "count": 1721,
+          "url": "https://www.goodreads.com/book/show/58867227",
+          "source": "page"
+        },
+        {
+          "platform": "amazon",
+          "name": "Amazon",
+          "score": 4.8,
+          "count": 5361,
+          "url": "https://www.amazon.com/dp/0593138910",
+          "source": "page"
+        }
+      ]
+    },
+    {
+      "title": "全人療癒",
+      "description": "",
+      "kobo_url": "https://www.kobo.com/tw/zh/ebook/Icvs8i8l9j-IUafTc4Eo4w",
+      "cover_url": "https://cdn.kobo.com/book-images/d7ba33a6-3144-40ef-bd52-591a9ab48abc/300/300/False/Icvs8i8l9j-IUafTc4Eo4w.jpg",
+      "list_price": 273,
+      "sale_price": 99,
+      "sale_date": "2026-12-18",
+      "ratings": [
+        {
+          "platform": "kobo",
+          "name": "Kobo",
+          "score": 5.0,
+          "count": 3,
+          "url": "https://www.kobo.com/tw/zh/ebook/Icvs8i8l9j-IUafTc4Eo4w",
+          "source": "kobo99"
+        },
+        {
+          "platform": "books",
+          "name": "博客來",
+          "score": 4.0,
+          "count": 1,
+          "url": "https://www.books.com.tw/products/E050099128",
+          "source": "page"
+        },
+        {
+          "platform": "readmoo",
+          "name": "讀墨",
+          "score": 5.0,
+          "count": 16,
+          "url": "https://kobo99.com/",
+          "source": "kobo99"
+        },
+        {
+          "platform": "goodreads",
+          "name": "Goodreads",
+          "score": 4.11,
+          "count": 36831,
+          "url": "https://www.goodreads.com/book/show/50997029",
+          "source": "kobo99"
+        },
+        {
+          "platform": "amazon",
+          "name": "Amazon",
+          "score": 4.8,
+          "count": 16596,
+          "url": "https://www.amazon.com/dp/B089SZ9JKW",
+          "source": "page"
+        }
+      ]
+    },
+    {
+      "title": "扪虱记",
+      "description": "",
+      "kobo_url": "https://www.kobo.com/tw/zh/ebook/FPz5_URa-zO6KZubBgjodw",
+      "cover_url": "https://cdn.kobo.com/book-images/bd28131f-40d2-401b-9c8c-8cd460ef8a22/300/300/False/FPz5_URa-zO6KZubBgjodw.jpg",
+      "list_price": 390,
+      "sale_price": 99,
+      "sale_date": "2026-12-18",
+      "ratings": []
+    },
+    {
+      "title": "佩吉男孩",
+      "description": "",
+      "kobo_url": "https://www.kobo.com/tw/zh/ebook/oa98PHDCcTepkhKrxoepVw",
+      "cover_url": "https://cdn.kobo.com/book-images/29bd9f12-f656-4282-acee-d36851ce0537/300/300/False/oa98PHDCcTepkhKrxoepVw.jpg",
+      "list_price": 336,
+      "sale_price": 99,
+      "sale_date": "2026-12-19",
+      "ratings": [
+        {
+          "platform": "kobo",
+          "name": "Kobo",
+          "score": 5.0,
+          "count": 1,
+          "url": "https://www.kobo.com/tw/zh/ebook/oa98PHDCcTepkhKrxoepVw",
+          "source": "kobo99"
+        },
+        {
+          "platform": "books",
+          "name": "博客來",
+          "score": 4.5,
+          "count": 2,
+          "url": "https://www.books.com.tw/products/0010971034",
+          "source": "page"
+        },
+        {
+          "platform": "readmoo",
+          "name": "讀墨",
+          "score": 4.2,
+          "count": 9,
+          "url": "https://kobo99.com/",
+          "source": "kobo99"
+        },
+        {
+          "platform": "goodreads",
+          "name": "Goodreads",
+          "score": 3.72,
+          "count": 80116,
+          "url": "https://www.goodreads.com/book/show/61675885-pageboy",
+          "source": "page"
+        },
+        {
+          "platform": "amazon",
+          "name": "Amazon",
+          "score": 4.3,
+          "count": 3538,
+          "url": "https://www.amazon.com/dp/1250878373",
+          "source": "page"
+        }
+      ]
+    },
+    {
+      "title": "回到地球",
+      "description": "",
+      "kobo_url": "https://www.kobo.com/tw/zh/ebook/81pIxPKawTSIHpfjE3re7Q",
+      "cover_url": "https://cdn.kobo.com/book-images/de981186-3622-4eff-ad80-6fe96c451b07/300/300/False/81pIxPKawTSIHpfjE3re7Q.jpg",
+      "list_price": 364,
+      "sale_price": 99,
+      "sale_date": "2026-12-20",
+      "ratings": [
+        {
+          "platform": "books",
+          "name": "博客來",
+          "score": 5.0,
+          "count": 1,
+          "url": "https://www.books.com.tw/products/0010943958",
+          "source": "page"
+        },
+        {
+          "platform": "readmoo",
+          "name": "讀墨",
+          "score": 4.0,
+          "count": 1,
+          "url": "https://kobo99.com/",
+          "source": "kobo99"
+        },
+        {
+          "platform": "goodreads",
+          "name": "Goodreads",
+          "score": 3.88,
+          "count": 231,
+          "url": "https://www.goodreads.com/book/show/57007982",
+          "source": "kobo99"
+        },
+        {
+          "platform": "amazon",
+          "name": "Amazon",
+          "score": 4.8,
+          "count": 87,
+          "url": "https://www.amazon.com/dp/1541675045",
+          "source": "page"
+        }
+      ]
+    },
+    {
+      "title": "羅素的幸福哲學",
+      "description": "",
+      "kobo_url": "https://www.kobo.com/tw/zh/ebook/SkekTo3M_ji_L-CAG0-D5g",
+      "cover_url": "https://cdn.kobo.com/book-images/a7c071fe-a4f4-45c0-800a-2f190435a6a4/300/300/False/SkekTo3M_ji_L-CAG0-D5g.jpg",
+      "list_price": 245,
+      "sale_price": 99,
+      "sale_date": "2026-12-21",
+      "ratings": [
+        {
+          "platform": "books",
+          "name": "博客來",
+          "score": 4.0,
+          "count": 1,
+          "url": "https://www.books.com.tw/products/E050265853",
+          "source": "page"
+        },
+        {
+          "platform": "readmoo",
+          "name": "讀墨",
+          "score": 4.5,
+          "count": 2,
+          "url": "https://kobo99.com/",
+          "source": "kobo99"
+        },
+        {
+          "platform": "goodreads",
+          "name": "Goodreads",
+          "score": 4.02,
+          "count": 17060,
+          "url": "https://www.goodreads.com/book/show/16234597-the-conquest-of-happiness",
+          "source": "page"
+        },
+        {
+          "platform": "amazon",
+          "name": "Amazon",
+          "score": 4.4,
+          "count": 44,
+          "url": "https://www.amazon.com/dp/B0DZ1DGMC7",
+          "source": "page"
+        }
+      ]
+    },
+    {
+      "title": "逆轉自體免疫疾病(二版)",
+      "description": "",
+      "kobo_url": "https://www.kobo.com/tw/zh/ebook/YIQeixe73z-y07I90iqkGg",
+      "cover_url": "https://cdn.kobo.com/book-images/52613cd0-6935-4a2c-8bc3-aaf87713dea4/300/300/False/YIQeixe73z-y07I90iqkGg.jpg",
+      "list_price": 385,
+      "sale_price": 99,
+      "sale_date": "2026-12-22",
+      "ratings": [
+        {
+          "platform": "readmoo",
+          "name": "讀墨",
+          "score": 4.3,
+          "count": 3,
+          "url": "https://kobo99.com/",
+          "source": "kobo99"
+        },
+        {
+          "platform": "goodreads",
+          "name": "Goodreads",
+          "score": 4.01,
+          "count": 496,
+          "url": "https://www.goodreads.com/book/show/41882502",
+          "source": "kobo99"
+        },
+        {
+          "platform": "amazon",
+          "name": "Amazon",
+          "score": 4.6,
+          "count": 609,
+          "url": "https://www.amazon.com/dp/B07F5Y8XBP",
+          "source": "page"
+        }
+      ]
+    },
+    {
+      "title": "六極物理",
+      "description": "",
+      "kobo_url": "https://www.kobo.com/tw/zh/ebook/gto2WqeWkjCwynKa_6mXow",
+      "cover_url": "https://cdn.kobo.com/book-images/d4d2eb42-d328-4a6d-bde7-251acf6b8e6b/300/300/False/gto2WqeWkjCwynKa_6mXow.jpg",
+      "list_price": 350,
+      "sale_price": 99,
+      "sale_date": "2026-12-23",
+      "ratings": [
+        {
+          "platform": "readmoo",
+          "name": "讀墨",
+          "score": 5.0,
+          "count": 1,
+          "url": "https://kobo99.com/",
+          "source": "kobo99"
+        }
+      ]
+    }
+  ]
+}
